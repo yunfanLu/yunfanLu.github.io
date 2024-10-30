@@ -17,15 +17,32 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Yunfan Lu, a final-year Ph.D. student at the HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en). I am also collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) from the University of Tokyo. My research focuses on event-based vision and computational imaging, aiming to develop more efficient and capable imaging systems. Specifically, my work addresses challenges such as high dynamic range (HDR), low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution. Previously, I obtained my master's degree from the University of Chinese Academy of Sciences, supervised by [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I was awarded the China National Scholarship. I completed my bachelor's degree at NUST, where I received a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
+<!-- I am Yunfan Lu, a final-year Ph.D. student at the HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en). I am also collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) from the University of Tokyo.
+My research focuses on **event-based vision and computational imaging**, aiming to develop more efficient and capable imaging systems. Specifically, my work addresses challenges such as high dynamic range (HDR), low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution. -->
+I am Yunfan Lu, a final-year Ph.D. student at HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en), and collaborating closely with [Prof. Yusheng](https://ywang-robot.com/) Wang at the University of Tokyo.
+My research centers on **event-based vision and computational imaging**, with a focus on challenges, *e.g.,* HDR, low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution.
 
-I also have industry experience at DJI, where I worked under the mentorship of [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), and at HONOR, where I collaborated with Dr. Ye Gao.
-In both roles, I focused on computational photography for mobile devices. My passion for photography has driven my choice to work on imaging technologies in industry and pursue research in this field during my Ph.D.
+I earned my master's degree from the University of Chinese Academy of Sciences under the supervision of [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I received the China National Scholarship (top 0.8%). I was also a visiting student at INRIA, Paris. During my bachelor's at NUST, I was awarded a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
 
+In industry, I gained experience at DJI under [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ) and at HONOR, working with Dr. Ye Gao, focusing on computational photography for mobile devices. My passion for imaging technology has driven my work across both academia and industry.
+
+<span style="color: #CC0000;">
+As I enter my final Ph.D. year in 2025, I seek visiting student opportunities and plan to pursue a postdoc in North America or Europe in 2026.
+
+<span style="color: #CC0000;">
+My goal is to contribute to the advancement of imaging systems.</span>
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+- *2024.06*: &nbsp;📰 I was interviewed by **China Daily** about computational imaging with event cameras. [Read the article](https://www.chinadaily.com.cn/a/202406/19/WS6671e8b8a31095c51c50993c.html)
+- *2024*: &nbsp;🎉🎉 Two papers published at **ECCV 2024**!
+- *2024*: &nbsp;🎉🎉 Two papers published at **CVPR 2024**, including one <span style="color: red;"> **Oral** 🎤</span>!
+- *2023*: &nbsp;🎉🎉 One Paper published at **CVPR 2023**!
+- *2022*: &nbsp;🎉🎉 One Paper published at **ECCV 2022**!
+
+
+# 🌟 Public Service
+- I have served as a reviewer for **TPAMI, IJCV, TMM, CVPR, ICCV, ECCV, NIPS, ICLR,** and **ICASSP**.
+
 
 # 📝 Publications
 
@@ -234,16 +251,13 @@ Pengyuan Zhou, Jinjing Zhu, Yiting Wang, **Yunfan Lu**, Zixiang Wei, Haolin Shi,
 
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+- 2019 Scholarship of Summer School by INRIA and Institut Français.
+- 2018 China National Scholarship. (Top 0.8%).
+- 2017 Silver Medal, The ACM-ICPC Asia Regional Contest 2017 Beijing Site (rank: 34/168).
+- 2017 Bronze Medal, The CCF-CCPC China Contest 2017 Qianhuangdao Site (rank: 51/276).
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
-
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
-
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+# 💻 Work Experience
+- 2023.09 - 2024.12, HKUST (Guangzhou), Teaching Assistant for courses Data Mining and Autonomous AI.
+- 2021.04 - 2022.01, HONOR, Senior Algorithm Engineer in Beijing, China, Sensor and Algorithm Solutions Department, led by Dr. Ye Gao.
+- 2020.07 - 2021.04, DJI, Algorithm Engineer in Shenzhen, China, Machine Learning Department, led by Dr. Menglong Zhu.
+- 2019.05 - 2020.02, Tencent Multimedia Laboratory, Research Intern in Beijing, China, supervised by Dr. Shan Liu.

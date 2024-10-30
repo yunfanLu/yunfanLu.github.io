@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yunfan Lu's Academic Homepage"
-description              : "Ph.D.; Event-based Vision and Computational Imaging."
+description              : "Ph.D.; Event-based Vision and Computational Imaging. ylu066 at connect.hkust-gz.edu.cn"
 repository               : "yunfanlu/yunfanlu.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,10 +23,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yunfan Lu"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : 
-  location         : 
+  bio              :
+  location         :
   employer         : "HKUST(gz)"
-  pubmed           : 
+  pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=nPUR_0sAAAAJ"
   email            : "ylu066@connect.hkust-gz.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
@@ -37,13 +37,13 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "https://github.com/yunfanlu"
+  github           : "yunfanlu"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/yunfanlu/"
+  linkedin         : "yunfanlu/"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
   orcid            : "https://orcid.org/my-orcid?orcid=0000-0002-7371-3189"
   pinterest        :
@@ -51,7 +51,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "https://x.com/YunfanLu"
+  twitter          : "YunfanLu"
   vine             :
   weibo            :
   xing             :

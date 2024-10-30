@@ -27,7 +27,7 @@ I earned my master's degree from the University of Chinese Academy of Sciences u
 In industry, I gained experience at DJI under [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ) and at HONOR, working with Dr. Ye Gao, focusing on computational photography for mobile devices. My passion for imaging technology has driven my work across both academia and industry.
 
 <span style="color: #CC0000;">
-As I enter my final Ph.D. year in 2025, I seek visiting student opportunities and plan to pursue a postdoc in North America or Europe in 2026.
+As I enter my final Ph.D. year in 2025, I seek visiting student opportunities and plan to pursue a postdoc in 2026.
 
 <span style="color: #CC0000;">
 My goal is to contribute to the advancement of imaging systems.</span>

@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: ""
+title: "Yunfan Lu's Academic Homepage"
 excerpt: ""
 author_profile: true
 redirect_from: 
@@ -17,9 +17,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+I am Yunfan Lu, a final-year Ph.D. student at the HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en). I am also collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) from the University of Tokyo. My research focuses on event-based vision and computational imaging, aiming to develop more efficient and capable imaging systems. Specifically, my work addresses challenges such as high dynamic range (HDR), deblurring, frame interpolation, rolling shutter correction, and super-resolution.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+Previously, I obtained my master's degree from the University of Chinese Academy of Sciences, supervised by [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I was awarded the China National Scholarship. I completed my bachelor's degree at NUST, where I received a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
+
+I also have industry experience at DJI, where I worked under the mentorship of [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), and at HONOR, where I collaborated with Dr. Ye Gao. 
+In both roles, I focused on computational photography for mobile devices. My passion for photography has driven my choice to work on imaging technologies in industry and pursue research in this field during my Ph.D.
 
 
 # 🔥 News

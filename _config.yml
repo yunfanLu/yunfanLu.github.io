@@ -23,9 +23,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yunfan Lu"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "Ph.D., HKUST; Event-based Vision and Computational Imaging Researcher"
-  location         : "Hong Kong"
-  employer         : "HKUST"
+  bio              : "Ph.D.; Event-based Vision and Computational Imaging."
+  location         : 
+  employer         : "HKUST(gz)"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=nPUR_0sAAAAJ"
   email            : "ylu066@connect.hkust-gz.edu.cn"

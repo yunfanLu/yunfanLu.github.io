@@ -3,7 +3,7 @@ permalink: /
 title: "Yunfan Lu's Academic Homepage"
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
@@ -17,44 +17,232 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Yunfan Lu, a final-year Ph.D. student at the HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en). I am also collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) from the University of Tokyo. My research focuses on event-based vision and computational imaging, aiming to develop more efficient and capable imaging systems. Specifically, my work addresses challenges such as high dynamic range (HDR), deblurring, frame interpolation, rolling shutter correction, and super-resolution.
+I am Yunfan Lu, a final-year Ph.D. student at the HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en). I am also collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) from the University of Tokyo. My research focuses on event-based vision and computational imaging, aiming to develop more efficient and capable imaging systems. Specifically, my work addresses challenges such as high dynamic range (HDR), low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution. Previously, I obtained my master's degree from the University of Chinese Academy of Sciences, supervised by [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I was awarded the China National Scholarship. I completed my bachelor's degree at NUST, where I received a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
 
-Previously, I obtained my master's degree from the University of Chinese Academy of Sciences, supervised by [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I was awarded the China National Scholarship. I completed my bachelor's degree at NUST, where I received a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
-
-I also have industry experience at DJI, where I worked under the mentorship of [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), and at HONOR, where I collaborated with Dr. Ye Gao. 
+I also have industry experience at DJI, where I worked under the mentorship of [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), and at HONOR, where I collaborated with Dr. Ye Gao.
 In both roles, I focused on computational photography for mobile devices. My passion for photography has driven my choice to work on imaging technologies in industry and pursue research in this field during my Ph.D.
 
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
 
-# 📝 Publications 
+# 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='images/0-eccv24-uniinr.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+## UniINR: Unifying Spatial-Temporal INR for RS Video Correction, Deblur, and Interpolation with an Event Camera
+**Yunfan LU**, Guoqiang Liang, Yusheng Wang, Lin Wang, Hui Xiong
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+*The first approach to recover arbitrary frame-rate sharp global shutter frames from rolling shutter blur frames and paired events.*
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+**Key Words:** Rolling Shutter Correction, Deblurring, Frame Interpolation
+
+[**📄 Paper**](https://arxiv.org/pdf/2305.15078), [**💻 Code**](https://github.com/yunfanLu/UniINR) [![GitHub stars](https://img.shields.io/github/stars/yunfanLu/UniINR?style=social)](https://github.com/yunfanLu/UniINR), [**🎥 Video**](https://youtu.be/Zfx9jBkSZmg)
+<!-- <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
 </div>
 </div>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='images/1-eccv24-inr-event.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Revisit Event Generation Model: Self-Supervised Learning of Event-to-Video Reconstruction with Implicit Neural Representations
+Zipeng Wang, **Yunfan LU**, Lin Wang
+
+*The first self-supervised approach to reconstruct high temporal resolution intensity frames from event data without training dataset.*
+
+**Key Words:** Implicit Neural Representations, Model-based Event-to-Video Reconstruction
+
+[**📄 Paper**](https://arxiv.org/pdf/2407.18500), [**💻 Code**](https://github.com/wzpscott/EvINR)[![GitHub stars](https://img.shields.io/github/stars/wzpscott/EvINR?style=social)](https://github.com/wzpscott/EvINR)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024 (Oral)</div><img src='images/4-cvpr24-lowlight.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Towards Robust Event-guided Low-Light Image Enhancement: A Large-Scale Real-World Event-Image Dataset and Novel Approach <span style="color: red;"> Oral 🎤</span>
+Guoqiang Liang, Kanghao Chen, Hangyu Li, **Yunfan LU**, Lin Wang
+
+*EvLight is a novel event-guided low-light image enhancement approach leveraging a new large-scale real-world event-image dataset, achieving superior performance through multi-scale fusion and SNR-guided feature selection.*
+
+**Key Words:** Low-light Enhancement, Real-world dataset
+
+[**📄 Paper**](https://arxiv.org/pdf/2404.00834), [**💻 Code**](https://github.com/EthanLiang99/EvLight) [![GitHub stars](https://img.shields.io/github/stars/EthanLiang99/EvLight?style=social)](https://github.com/EthanLiang99/EvLight)
+, **💾 Dataset** [Baidu Pan](https://pan.baidu.com/s/1ad56IgSmCwDhorhwAwFlog?pwd=w7qe),[OneDrive](https://hkustgz-my.sharepoint.com/:f:/g/personal/gliang041_connect_hkust-gz_edu_cn/Ep_8Acz6cd1GjwtmEjAG0w8BkQsBWDjyHf9_56XSLTNLSw)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR W 2024</div><img src='images/3-cvpr24-demosaic.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Event Camera Demosaicing via Swin Transformer and Pixel-focus Loss
+**Yunfan LU**, Yijie Xu, Wenzong MA, Weiyu Guo, Hui Xiong
+
+*A Swin-Transformer-based model is proposed to tackle **MIPI-2024 demosaicing challenges** ([Link](https://arxiv.org/pdf/2405.04867)) in the RAW domain of event cameras.*
+
+**Key Words:** Event Camera Demosaicing, RAW domain
+
+[**📄 Paper**](https://arxiv.org/pdf/2404.02731), [**📄 MIPI-2024 Workshop Report**](https://arxiv.org/pdf/2405.04867)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2023</div><img src='images/5-cvpr23-egvsr.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Learning Spatial-Temporal Implicit Neural Representations for Event-Guided Video Super-Resolution
+**Yunfan Lu**, Zipeng Wang, Minjie Liu, Hongjian Wang, Lin Wang
+
+*This paper presents a novel framework for video super-resolution (VSR) at arbitrary scales using event cameras, leveraging implicit neural representations and spatial-temporal interpolation to achieve superior performance over prior methods.*
+
+**Key Words:** Video Super-Resolution, Implicit Neural Representations
+
+[**📄 Paper**](https://arxiv.org/pdf/2303.13767), [**💻 Code**](https://github.com/yunfanLu/INR-Event-VSR) [![GitHub stars](https://img.shields.io/github/stars/yunfanLu/INR-Event-VSR?style=social)](https://github.com/yunfanLu/INR-Event-VSR)
+, [**💾 Dataset**](https://pan.baidu.com/s/1_J9rNdhEjEsMSLrv5biflg) `pw: cvpr`, [**🎥 Video**](https://youtu.be/ty531p2Me7Q?si=vFSSi1L8ayyIielv)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><img src='images/6-eccv22-mmp.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Efficient video deblurring guided by motion magnitude
+Yusheng Wang, **Yunfan Lu**, Ye Gao, Lin Wang, Zhihang Zhong, Yinqiang Zheng, Atsushi Yamashita
+
+*Deblurring framework that uses motion magnitude prior to guide efficient video deblurring via pixel-wise blur detection and integration into a recurrent neural network.*
+
+**Key Words:** Video Deblurring, Motion Magnitude Prior
+
+[**📄 Paper**](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136790403.pdf),
+[**💻 Code**](https://github.com/sollynoay/MMP-RNN) [![GitHub stars](https://img.shields.io/github/stars/sollynoay/MMP-RNN?style=social)](https://github.com/sollynoay/MMP-RNN)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Sensor 2021</div><img src='images/7-change.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Three-Dimensional Model of the Moon with Semantic Information of Craters Based on Chang’e Data
+Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
+
+*This paper proposes a framework to create a 3D model of the Moon with crater information using Chang'E data.*
+
+**Key Words:** Chang E Dataset, 3D model of the Moon, Crater Information
+
+[**📄 Paper**](https://www.mdpi.com/1424-8220/21/3/959)
+</div>
+</div>
+
+
+<!--  -->
+# 📑 Underviewed Papers
+
+<!-- Under View -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">underview</div><img src='images/8-hrinr.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## HR-INR: Continuous Space-Time Video Super-Resolution via Event Camera
+**Yunfan Lu**, Zipeng Wang, Yusheng Wang, Hui Xiong
+
+*HR-INR, a novel C-STVSR framework utilizing event cameras and implicit neural representation to effectively capture holistic dependencies and regional nonlinear motions for video super-resolution, achieving superior performance across multiple datasets.*
+
+**Key Words:** Continuous Space-time Video Super-resolution, Event Temporal Pyramid Representation
+
+[**📄 Paper**](https://www.mdpi.com/1424-8220/21/3/959),
+[**💻 Code**](https://github.com/yunfanLu/HR-INR)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">underview</div><img src='images/14-evlight++.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Low-Light Video Enhancement with an Event Camera: A Large-Scale Real-World Dataset, Novel Method, and More
+Kanghao Chen, Guoqiang Liang, Hangyu Li, **Yunfan Lu**, Lin Wang
+
+*EvLight++ is an event-guided low-light video enhancement method using a large-scale event-video dataset, significantly improving enhancement quality and performance in semantic segmentation and depth estimation.*
+
+**Key Words:** Low-light Video Enhancement, Large-scale Dataset
+
+[**📄 Paper**](https://arxiv.org/pdf/2408.16254),
+[**💻 Code**](https://github.com/EthanLiang99/EvLight)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">underview</div><img src='images/11-egrsvfi.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Self-supervised Learning of Event-guided Video Frame Interpolation for Rolling Shutter Frames
+Yunfan Lu, Guoqiang Liang, Lin Wang
+
+*A self-supervised framework for recovering arbitrary frame rate global shutter frames from rolling shutter frames using event camera guidance, leveraging displacement field estimation to correct distortion and achieve video frame interpolation.*
+
+**Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
+
+[**📄 Paper**](https://arxiv.org/pdf/2306.15507)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">underview</div><img src='images/10-prior-survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Priors in Deep Image Restoration and Enhancement: A Survey
+Yunfan Lu, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
+
+*Comprehensive survey on the role of priors in deep learning-based image restoration and enhancement, offering a theoretical analysis, taxonomy, discussion of applications, and future research directions..*
+
+**Key Words:** Survey, Image Restoration and Enhancement, Priors Analysis
+
+[**📄 Paper**](https://arxiv.org/pdf/2302.08890), [**📝 Page**](https://github.com/yunfanLu/Awesome-Events-Deep-Learning)[![GitHub stars](https://img.shields.io/github/stars/yunfanLu/Awesome-Events-Deep-Learning?style=social)](https://github.com/yunfanLu/Awesome-Events-Deep-Learning)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">underview</div><img src='images/9-ev-survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Deep learning for event-based vision: A comprehensive survey and benchmarks
+Xu Zheng, Yexin Liu, **Yunfan Lu**, Tongyan Hua, Tianbo Pan, Weiming Zhang, Dacheng Tao, Lin Wang
+
+*This paper presents a comprehensive survey of deep learning (DL) techniques for event-based vision, categorizing methods, benchmarking experiments, and discussing future challenges and opportunities in this emerging field..*
+
+**Key Words:** Survey, Event Cameras, Deep Learning, Vision and Robotics
+
+[**📄 Paper**](https://arxiv.org/pdf/2302.08890), [**📝 Page**](https://github.com/yunfanLu/Awesome-Events-Deep-Learning)[![GitHub stars](https://img.shields.io/github/stars/yunfanLu/Awesome-Events-Deep-Learning?style=social)](https://github.com/yunfanLu/Awesome-Events-Deep-Learning)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">underview</div><img src='images/12-vmeta-survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Vetaverse: Technologies, applications, and visions toward the intersection of metaverse, vehicles, and transportation systems
+Pengyuan Zhou, Jinjing Zhu, Yiting Wang, **Yunfan Lu**, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
+
+*Vetaverse, a concept blending the vehicular industry and Metaverse into a continuum, providing large-scale transportation system management (TS-Metaverse) and personalized immersive infotainment (IV-Metaverse), while discussing enabling technologies, challenges, and future research directions..*
+
+**Key Words:** Vehicular-Metaverse, Intelligent Transportation Systems, Immersive infotainment
+
+[**📄 Paper**](https://arxiv.org/pdf/2210.15109)
+</div>
+</div>
+
+
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
 
 # 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
 
 # 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
 
 # 💻 Internships

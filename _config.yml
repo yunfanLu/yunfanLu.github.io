@@ -25,7 +25,7 @@ author:
   avatar           : "images/android-chrome-512x512.png"
   bio              : "Ph.D., HKUST; Event-based Vision and Computational Imaging Researcher"
   location         : "Hong Kong"
-  employer         : "Hong Kong University of Science and Technology (Guangzhou)"
+  employer         : "HKUST"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=nPUR_0sAAAAJ"
   email            : "ylu066@connect.hkust-gz.edu.cn"
@@ -51,7 +51,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : 
+  twitter          : "https://x.com/YunfanLu"
   vine             :
   weibo            :
   xing             :

@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yunfan Lu's Academic Homepage"
-description              : "Research in Event-based Vision and Computational Imaging."
+description              : "Ph.D.; Event-based Vision and Computational Imaging."
 repository               : "yunfanlu/yunfanlu.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yunfan Lu"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "Ph.D.; Event-based Vision and Computational Imaging."
+  bio              : 
   location         : 
   employer         : "HKUST(gz)"
   pubmed           : 

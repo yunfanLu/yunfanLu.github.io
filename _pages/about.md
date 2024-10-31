@@ -263,6 +263,6 @@ Pengyuan Zhou, Jinjing Zhu, Yiting Wang, **Yunfan Lu**, Zixiang Wei, Haolin Shi,
 - 2023.09 - 2024.12, HKUST (gz), Teaching Assistant for courses [Data Mining (taught by Prof. Xiong)](https://www.hkust-gz.edu.cn/people/hui-xiong/) and [Autonomous AI (taught by Prof. Junwei Liang)](https://junweiliang.me/teaching.html#teaching).
 - 2021.04 - 2022.01, HONOR, Senior Algorithm Engineer in Beijing, China, Sensor and Algorithm Solutions Department, led by Dr. Ye Gao.
 - 2020.07 - 2021.04, DJI, Algorithm Engineer in Shenzhen, China, Machine Learning Department, led by Dr. Menglong Zhu.
-- 2019.05 - 2020.02, Tencent Multimedia Laboratory, Research Intern in Beijing, China, supervised by Dr. Shan Liu.
+- 2019.05 - 2020.02, Tencent, Multimedia Laboratory, Research Intern in Beijing, China, led by Dr. Shan Liu.
 
 <script type="text/javascript" src="//rf.revolvermaps.com/0/0/8.js?i=51l6y6ouwo0&amp;m=0&amp;c=ff0000&amp;cr1=ffffff&amp;f=arial&amp;l=33" async="async"></script>

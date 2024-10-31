@@ -19,7 +19,7 @@ redirect_from:
 
 <!-- I am Yunfan Lu, a final-year Ph.D. student at the HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en). I am also collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) from the University of Tokyo.
 My research focuses on **event-based vision and computational imaging**, aiming to develop more efficient and capable imaging systems. Specifically, my work addresses challenges such as high dynamic range (HDR), low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution. -->
-I am Yunfan Lu, a final-year Ph.D. student at HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en), and collaborating closely with [Prof. Yusheng](https://ywang-robot.com/) Wang at the University of Tokyo.
+I am Yunfan Lu, a final-year Ph.D. student at HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en), and collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) at the University of Tokyo.
 My research centers on **event-based vision and computational imaging**, with a focus on challenges, *e.g.,* HDR, low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution.
 
 I earned my master's degree from the University of Chinese Academy of Sciences under the supervision of [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I received the China National Scholarship (top 0.8%). I was also a visiting student at INRIA, Paris. During my bachelor's at NUST, I was awarded a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
@@ -29,8 +29,8 @@ In industry, I gained experience at DJI under [Dr. Menglong Zhu](https://scholar
 <span style="color: #CC0000;">
 As I enter my final Ph.D. year in 2025, I seek visiting student opportunities and plan to pursue a postdoc in 2026.
 
-<span style="color: #CC0000;">
-My goal is to contribute to the advancement of imaging systems.</span>
+<span style="color: #CC0000; font-style: italic;">
+My long-term goal is to contribute to the advancement of imaging systems, specifically by developing an end-to-end design that encompasses optical structure, sensor design, and imaging algorithm development.</span>
 
 # 🔥 News
 - *2024.06*: &nbsp;📰 I was interviewed by **China Daily** about computational imaging with event cameras. [Read the article](https://www.chinadaily.com.cn/a/202406/19/WS6671e8b8a31095c51c50993c.html)
@@ -186,6 +186,7 @@ Kanghao Chen, Guoqiang Liang, Hangyu Li, **Yunfan Lu**, Lin Wang
 
 [**📄 Paper**](https://arxiv.org/pdf/2408.16254),
 [**💻 Code**](https://github.com/EthanLiang99/EvLight)
+[![GitHub stars](https://img.shields.io/github/stars/EthanLiang99/EvLight?style=social)](https://github.com/EthanLiang99/EvLight)
 </div>
 </div>
 
@@ -214,7 +215,9 @@ Yunfan Lu, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
 
 **Key Words:** Survey, Image Restoration and Enhancement, Priors Analysis
 
-[**📄 Paper**](https://arxiv.org/pdf/2302.08890), [**📝 Page**](https://github.com/yunfanLu/Awesome-Events-Deep-Learning)[![GitHub stars](https://img.shields.io/github/stars/yunfanLu/Awesome-Events-Deep-Learning?style=social)](https://github.com/yunfanLu/Awesome-Events-Deep-Learning)
+[**📄 Paper**](https://arxiv.org/pdf/2302.08890),
+[**📝 Page**](https://github.com/yunfanLu/Awesome-Image-Prior)
+[![GitHub stars](https://img.shields.io/github/stars/yunfanLu/Awesome-Image-Prior?style=social)](https://github.com/yunfanLu/Awesome-Image-Prior)
 </div>
 </div>
 
@@ -257,7 +260,9 @@ Pengyuan Zhou, Jinjing Zhu, Yiting Wang, **Yunfan Lu**, Zixiang Wei, Haolin Shi,
 - 2017 Bronze Medal, The CCF-CCPC China Contest 2017 Qianhuangdao Site (rank: 51/276).
 
 # 💻 Work Experience
-- 2023.09 - 2024.12, HKUST (Guangzhou), Teaching Assistant for courses Data Mining and Autonomous AI.
+- 2023.09 - 2024.12, HKUST (gz), Teaching Assistant for courses [Data Mining (taught by Prof. Xiong)](https://www.hkust-gz.edu.cn/people/hui-xiong/) and [Autonomous AI (taught by Prof. Junwei Liang)](https://junweiliang.me/teaching.html#teaching).
 - 2021.04 - 2022.01, HONOR, Senior Algorithm Engineer in Beijing, China, Sensor and Algorithm Solutions Department, led by Dr. Ye Gao.
 - 2020.07 - 2021.04, DJI, Algorithm Engineer in Shenzhen, China, Machine Learning Department, led by Dr. Menglong Zhu.
 - 2019.05 - 2020.02, Tencent Multimedia Laboratory, Research Intern in Beijing, China, supervised by Dr. Shan Liu.
+
+<script type="text/javascript" src="//rf.revolvermaps.com/0/0/8.js?i=51l6y6ouwo0&amp;m=0&amp;c=ff0000&amp;cr1=ffffff&amp;f=arial&amp;l=33" async="async"></script>

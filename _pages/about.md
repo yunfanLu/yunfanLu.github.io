@@ -263,7 +263,6 @@ Pengyuan Zhou, Jinjing Zhu, Yiting Wang, **Yunfan Lu**, Zixiang Wei, Haolin Shi,
 - 2020.07 - 2021.04, DJI, Algorithm Engineer in Shenzhen, China, Machine Learning Department, led by Dr. Menglong Zhu.
 - 2019.05 - 2020.02, Tencent, Multimedia Laboratory, Research Intern in Beijing, China, led by Dr. Shan Liu.
 
-```
-<script type="text/javascript" src="//rf.revolvermaps.com/0/0/8.js?i=51l6y6ouwo0&amp;m=0&amp;c=ff0000&amp;cr1=ffffff&amp;f=arial&amp;l=33" async="async"></script>
-```
-<script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=VbX3oPL9Em_6AJ0mfq2WBPf4-08G4ZPapaz7QR7iwaM"></script>
+<div id="clustrmap-container" style="width: 400px; height: 400px; overflow: hidden; position: relative;">
+  <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=VbX3oPL9Em_6AJ0mfq2WBPf4-08G4ZPapaz7QR7iwaM"></script>
+</div>

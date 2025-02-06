@@ -31,6 +31,7 @@ As I enter my final Ph.D. year in 2025, I seek visiting student opportunities an
 
 
 # 🔥 News
+- *2025.01*: &nbsp;🎉🎉 One paper accepted at ICLR 2025!
 - *2024.06*: &nbsp;📰 I was interviewed by **China Daily** about computational imaging with event cameras. [Read the article](https://www.chinadaily.com.cn/a/202406/19/WS6671e8b8a31095c51c50993c.html)
 - *2024*: &nbsp;🎉🎉 Two papers published at **ECCV 2024**!
 - *2024*: &nbsp;🎉🎉 Two papers published at **CVPR 2024**, including one <span style="color: red;"> **Oral** 🎤</span>!
@@ -43,6 +44,21 @@ As I enter my final Ph.D. year in 2025, I seek visiting student opportunities an
 
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><img src='images/0-iclr25-rgbe-isp.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## RGB-Event ISP: The Dataset and Benchmark
+**Yunfan LU**, Yanlin Qian, Ziyang Rao, Junren Xiao, Liming Chen, Hui Xiong
+
+*The first dataset and benchmark for event-guided ISP, leveraging event-RAW paired data to enhance the ISP pipeline.*
+
+**Key Words:** Event Camera, Image Signal Processor, Color Correction, Denoising
+
+[**📄 Paper**](https://arxiv.org/abs/2501.19129), [**💻 Code**](https://github.com/yunfanLu/RGB-Event-ISP) [![GitHub stars](https://img.shields.io/github/stars/yunfanLu/RGB-Event-ISP?style=social)](https://github.com/yunfanLu/RGB-Event-ISP)
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='images/0-eccv24-uniinr.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">

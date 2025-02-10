@@ -51,8 +51,6 @@ As I enter my final Ph.D. year in 2025, I seek visiting student opportunities an
 ## RGB-Event ISP: The Dataset and Benchmark
 **Yunfan LU**, Yanlin Qian, Ziyang Rao, Junren Xiao, Liming Chen, Hui Xiong
 
-*The first dataset and benchmark for event-guided ISP, leveraging event-RAW paired data to enhance the ISP pipeline.*
-
 **Key Words:** Event Camera, Image Signal Processor, Color Correction, Denoising
 
 [**📄 Paper**](https://arxiv.org/abs/2501.19129), [**💻 Code**](https://github.com/yunfanLu/RGB-Event-ISP) [![GitHub stars](https://img.shields.io/github/stars/yunfanLu/RGB-Event-ISP?style=social)](https://github.com/yunfanLu/RGB-Event-ISP)
@@ -65,8 +63,6 @@ As I enter my final Ph.D. year in 2025, I seek visiting student opportunities an
 
 ## UniINR: Unifying Spatial-Temporal INR for RS Video Correction, Deblur, and Interpolation with an Event Camera
 **Yunfan LU**, Guoqiang Liang, Yusheng Wang, Lin Wang, Hui Xiong
-
-*The first approach to recover arbitrary frame-rate sharp global shutter frames from rolling shutter blur frames and paired events.*
 
 **Key Words:** Rolling Shutter Correction, Deblurring, Frame Interpolation
 
@@ -83,8 +79,6 @@ As I enter my final Ph.D. year in 2025, I seek visiting student opportunities an
 ## Revisit Event Generation Model: Self-Supervised Learning of Event-to-Video Reconstruction with Implicit Neural Representations
 Zipeng Wang, **Yunfan LU**, Lin Wang
 
-*The first self-supervised approach to reconstruct high temporal resolution intensity frames from event data without training dataset.*
-
 **Key Words:** Implicit Neural Representations, Model-based Event-to-Video Reconstruction
 
 [**📄 Paper**](https://arxiv.org/pdf/2407.18500), [**💻 Code**](https://github.com/wzpscott/EvINR)[![GitHub stars](https://img.shields.io/github/stars/wzpscott/EvINR?style=social)](https://github.com/wzpscott/EvINR)
@@ -97,8 +91,6 @@ Zipeng Wang, **Yunfan LU**, Lin Wang
 
 ## Towards Robust Event-guided Low-Light Image Enhancement: A Large-Scale Real-World Event-Image Dataset and Novel Approach <span style="color: red;"> Oral 🎤</span>
 Guoqiang Liang, Kanghao Chen, Hangyu Li, **Yunfan LU**, Lin Wang
-
-*EvLight is a novel event-guided low-light image enhancement approach leveraging a new large-scale real-world event-image dataset, achieving superior performance through multi-scale fusion and SNR-guided feature selection.*
 
 **Key Words:** Low-light Enhancement, Real-world dataset
 
@@ -113,8 +105,6 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li, **Yunfan LU**, Lin Wang
 ## Event Camera Demosaicing via Swin Transformer and Pixel-focus Loss
 **Yunfan LU**, Yijie Xu, Wenzong MA, Weiyu Guo, Hui Xiong
 
-*A Swin-Transformer-based model is proposed to tackle **MIPI-2024 demosaicing challenges** ([Link](https://arxiv.org/pdf/2405.04867)) in the RAW domain of event cameras.*
-
 **Key Words:** Event Camera Demosaicing, RAW domain
 
 [**📄 Paper**](https://arxiv.org/pdf/2404.02731), [**📄 MIPI-2024 Workshop Report**](https://arxiv.org/pdf/2405.04867)
@@ -126,8 +116,6 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li, **Yunfan LU**, Lin Wang
 
 ## Learning Spatial-Temporal Implicit Neural Representations for Event-Guided Video Super-Resolution
 **Yunfan Lu**, Zipeng Wang, Minjie Liu, Hongjian Wang, Lin Wang
-
-*This paper presents a novel framework for video super-resolution (VSR) at arbitrary scales using event cameras, leveraging implicit neural representations and spatial-temporal interpolation to achieve superior performance over prior methods.*
 
 **Key Words:** Video Super-Resolution, Implicit Neural Representations
 
@@ -143,8 +131,6 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li, **Yunfan LU**, Lin Wang
 ## Efficient video deblurring guided by motion magnitude
 Yusheng Wang, **Yunfan Lu**, Ye Gao, Lin Wang, Zhihang Zhong, Yinqiang Zheng, Atsushi Yamashita
 
-*Deblurring framework that uses motion magnitude prior to guide efficient video deblurring via pixel-wise blur detection and integration into a recurrent neural network.*
-
 **Key Words:** Video Deblurring, Motion Magnitude Prior
 
 [**📄 Paper**](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136790403.pdf),
@@ -158,8 +144,6 @@ Yusheng Wang, **Yunfan Lu**, Ye Gao, Lin Wang, Zhihang Zhong, Yinqiang Zheng, At
 
 ## Three-Dimensional Model of the Moon with Semantic Information of Craters Based on Chang’e Data
 Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
-
-*This paper proposes a framework to create a 3D model of the Moon with crater information using Chang'E data.*
 
 **Key Words:** Chang E Dataset, 3D model of the Moon, Crater Information
 
@@ -178,8 +162,6 @@ Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
 ## HR-INR: Continuous Space-Time Video Super-Resolution via Event Camera
 **Yunfan Lu**, Zipeng Wang, Yusheng Wang, Hui Xiong
 
-*HR-INR, a novel C-STVSR framework utilizing event cameras and implicit neural representation to effectively capture holistic dependencies and regional nonlinear motions for video super-resolution, achieving superior performance across multiple datasets.*
-
 **Key Words:** Continuous Space-time Video Super-resolution, Event Temporal Pyramid Representation
 
 [**📄 Paper**](https://www.mdpi.com/1424-8220/21/3/959),
@@ -193,8 +175,6 @@ Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
 
 ## Low-Light Video Enhancement with an Event Camera: A Large-Scale Real-World Dataset, Novel Method, and More
 Kanghao Chen, Guoqiang Liang, Hangyu Li, **Yunfan Lu**, Lin Wang
-
-*EvLight++ is an event-guided low-light video enhancement method using a large-scale event-video dataset, significantly improving enhancement quality and performance in semantic segmentation and depth estimation.*
 
 **Key Words:** Low-light Video Enhancement, Large-scale Dataset
 
@@ -211,8 +191,6 @@ Kanghao Chen, Guoqiang Liang, Hangyu Li, **Yunfan Lu**, Lin Wang
 ## Self-supervised Learning of Event-guided Video Frame Interpolation for Rolling Shutter Frames
 Yunfan Lu, Guoqiang Liang, Lin Wang
 
-*A self-supervised framework for recovering arbitrary frame rate global shutter frames from rolling shutter frames using event camera guidance, leveraging displacement field estimation to correct distortion and achieve video frame interpolation.*
-
 **Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
 
 [**📄 Paper**](https://arxiv.org/pdf/2306.15507)
@@ -224,8 +202,6 @@ Yunfan Lu, Guoqiang Liang, Lin Wang
 
 ## Priors in Deep Image Restoration and Enhancement: A Survey
 Yunfan Lu, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
-
-*Comprehensive survey on the role of priors in deep learning-based image restoration and enhancement, offering a theoretical analysis, taxonomy, discussion of applications, and future research directions..*
 
 **Key Words:** Survey, Image Restoration and Enhancement, Priors Analysis
 
@@ -242,8 +218,6 @@ Yunfan Lu, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
 ## Deep learning for event-based vision: A comprehensive survey and benchmarks
 Xu Zheng, Yexin Liu, **Yunfan Lu**, Tongyan Hua, Tianbo Pan, Weiming Zhang, Dacheng Tao, Lin Wang
 
-*This paper presents a comprehensive survey of deep learning (DL) techniques for event-based vision, categorizing methods, benchmarking experiments, and discussing future challenges and opportunities in this emerging field..*
-
 **Key Words:** Survey, Event Cameras, Deep Learning, Vision and Robotics
 
 [**📄 Paper**](https://arxiv.org/pdf/2302.08890), [**📝 Page**](https://github.com/yunfanLu/Awesome-Events-Deep-Learning)[![GitHub stars](https://img.shields.io/github/stars/yunfanLu/Awesome-Events-Deep-Learning?style=social)](https://github.com/yunfanLu/Awesome-Events-Deep-Learning)
@@ -256,8 +230,6 @@ Xu Zheng, Yexin Liu, **Yunfan Lu**, Tongyan Hua, Tianbo Pan, Weiming Zhang, Dach
 
 ## Vetaverse: Technologies, applications, and visions toward the intersection of metaverse, vehicles, and transportation systems
 Pengyuan Zhou, Jinjing Zhu, Yiting Wang, **Yunfan Lu**, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
-
-*Vetaverse, a concept blending the vehicular industry and Metaverse into a continuum, providing large-scale transportation system management (TS-Metaverse) and personalized immersive infotainment (IV-Metaverse), while discussing enabling technologies, challenges, and future research directions..*
 
 **Key Words:** Vehicular-Metaverse, Intelligent Transportation Systems, Immersive infotainment
 

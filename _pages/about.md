@@ -33,6 +33,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 
 
 # 🔥 News
+- *2025.03*: &nbsp;🎉🎉 One paper accepted at **CVPR 2025**!
 - *2025.01*: &nbsp;🎉🎉 One paper accepted at **ICLR 2025**!
 - *2024.06*: &nbsp;📰 I was interviewed by **China Daily** about computational imaging with event cameras. [Read the article](https://www.chinadaily.com.cn/a/202406/19/WS6671e8b8a31095c51c50993c.html)
 - *2024*: &nbsp;🎉🎉 Two papers published at **ECCV 2024**!

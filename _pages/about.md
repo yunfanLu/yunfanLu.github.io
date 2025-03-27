@@ -60,6 +60,18 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/0-cvpr25-hybrid-demosaic.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Binarized Mamba-Transformer for Lightweight Quad Bayer HybridEVS Demosaicing
+Shiyang Zhou, Haijin Zeng, Yunfan Lu, Tong Shao, Ke Tang, Yongyong Chen, Jie Liu, Jingyong Su
+
+**Key Words:** Hybrid Camera, Binarized NN, HybridEVS Demosaicing
+
+[**📄 Paper**](https://arxiv.org/abs/2503.16134), [**💻 Code**](https://github.com/Clausy9/BMTNet) [![GitHub stars](https://img.shields.io/github/stars/Clausy9/BMTNet?style=social)](https://github.com/Clausy9/BMTNet)
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='images/0-eccv24-uniinr.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">

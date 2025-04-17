@@ -17,13 +17,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Yunfan Lu, a final-year Ph.D. student at HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en), and collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) at the University of Tokyo.
+I am Yunfan Lu, a final-year Ph.D. student at HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en), and collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) at the University of Tokyo, [Dr. Xiaogang Xu](https://xuxiaogang.com/) at CUHK and [Dr. Yanlin Qian](https://scholar.google.co.uk/citations?user=EMnEhLIAAAAJ&hl=en) at Tampere University.
 My research centers on **event-based vision and computational imaging**, with a focus on challenges, *e.g.,* HDR, low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution.
 <span style="color: #CC0000; font-style: italic;">
 My long-term objective is to develop imaging systems for robots that emulate the agility of biological vision by designing an integrated approach that includes optical structures, sensor technology, and advanced imaging algorithms.</span>
 
 I earned my master's degree from the University of Chinese Academy of Sciences under the supervision of [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I received the China National Scholarship (top 0.8%). I was also a visiting student at INRIA, Paris. During my bachelor's at NUST, I was awarded a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
-In industry, I gained experience at DJI under [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ) and at HONOR, working with Dr. Ye Gao, focusing on computational photography for mobile devices. My passion for imaging technology has driven my work across both academia and industry.
+In industry, I gained experience with [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), [Dr. Ye Gao](https://openreview.net/profile?id=~Ye_Gao1) and [Dr. LiChao Huang](https://scholar.google.com/citations?user=F2e_jZMAAAAJ&hl=en), focusing on computational photography for mobile devices. My passion for imaging technology has driven my work across both academia and industry.
 
 <span style="color: #CC0000;">
 As I enter my final Ph.D. year in 2025, I seek visiting student opportunities and plan to pursue a postdoc in 2026.

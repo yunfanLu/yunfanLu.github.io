@@ -17,7 +17,10 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Yunfan Lu, a final-year Ph.D. student at HKUST (gz), supervised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en), and collaborating closely with [Prof. Yusheng Wang](https://ywang-robot.com/) at the University of Tokyo, [Dr. Xiaogang Xu](https://xuxiaogang.com/) at CUHK and [Dr. Yanlin Qian](https://scholar.google.co.uk/citations?user=EMnEhLIAAAAJ&hl=en) at Tampere University.
+👋 Hi, I’m **Yunfan Lu**, a final-year Ph.D. student at **HKUST (GZ)**, advised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en).
+🔬 I’m currently a **visiting researcher** at the [Robotics and Perception Group (RPG)](https://rpg.ifi.uzh.ch/people.html), led by [Prof. Davide Scaramuzza](https://rpg.ifi.uzh.ch/people_scaramuzza.html), at the **University of Zurich**.
+My research focuses on **event cameras** and their applications in high-speed and high dynamic range vision.
+🤝 I also collaborate closely with [Prof. Yusheng Wang](https://ywang-robot.com/) at the University of Tokyo, [Dr. Xiaogang Xu](https://xuxiaogang.com/) at CUHK and [Dr. Yanlin Qian](https://scholar.google.co.uk/citations?user=EMnEhLIAAAAJ&hl=en) at Tampere University.
 My research centers on **event-based vision and computational imaging**, with a focus on challenges, *e.g.,* HDR, low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution.
 <span style="color: #CC0000; font-style: italic;">
 My long-term objective is to develop imaging systems for robots that emulate the agility of biological vision by designing an integrated approach that includes optical structures, sensor technology, and advanced imaging algorithms.</span>

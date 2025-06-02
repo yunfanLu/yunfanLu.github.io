@@ -36,6 +36,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 
 
 # 🔥 News
+- *2025.05*: &nbsp;🎉🎉 One paper accepted at **IEEE TVCG**!
 - *2025.03*: &nbsp;🎉🎉 One paper accepted at **CVPR 2025**!
 - *2025.01*: &nbsp;🎉🎉 One paper accepted at **ICLR 2025**!
 - *2024.06*: &nbsp;📰 I was interviewed by **China Daily** about computational imaging with event cameras. [Read the article](https://www.chinadaily.com.cn/a/202406/19/WS6671e8b8a31095c51c50993c.html)
@@ -62,6 +63,19 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 [**📄 Paper**](https://arxiv.org/abs/2501.19129), [**💻 Code**](https://github.com/yunfanLu/RGB-Event-ISP) [![GitHub stars](https://img.shields.io/github/stars/yunfanLu/RGB-Event-ISP?style=social)](https://github.com/yunfanLu/RGB-Event-ISP)
 </div>
 </div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TVCG</div><img src='images/11-egrsvfi.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Self-supervised Learning of Event-guided Video Frame Interpolation for Rolling Shutter Frames
+Yunfan Lu, Guoqiang Liang, Lin Wang
+
+**Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
+
+[**📄 Paper**](https://arxiv.org/pdf/2306.15507)
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/0-cvpr25-hybrid-demosaic.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -202,18 +216,6 @@ Kanghao Chen, Guoqiang Liang, Hangyu Li, **Yunfan Lu**, Lin Wang
 </div>
 </div>
 
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/11-egrsvfi.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-## Self-supervised Learning of Event-guided Video Frame Interpolation for Rolling Shutter Frames
-Yunfan Lu, Guoqiang Liang, Lin Wang
-
-**Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
-
-[**📄 Paper**](https://arxiv.org/pdf/2306.15507)
-</div>
-</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/10-prior-survey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">

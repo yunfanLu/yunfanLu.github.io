@@ -72,7 +72,7 @@ Yunfan Lu, Guoqiang Liang, Lin Wang
 
 **Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
 
-[**📄 Paper**](https://arxiv.org/pdf/2306.15507)
+[**📄 Paper**](https://arxiv.org/pdf/2306.15507),[**💻 Code**](https://github.com/yunfanLu/Self-EvRSVFI) [![GitHub stars](https://img.shields.io/github/stars/yunfanLu/Self-EvRSVFI?style=social)](https://github.com/yunfanLu/Self-EvRSVFI)
 </div>
 </div>
 

@@ -109,7 +109,7 @@ Shiyang Zhou, Haijin Zeng, Yunfan Lu, Tong Shao, Ke Tang, Yongyong Chen, Jie Liu
 <div class='paper-box-text' markdown="1">
 
 ## Revisit Event Generation Model: Self-Supervised Learning of Event-to-Video Reconstruction with Implicit Neural Representations
-Zipeng Wang, **Yunfan LU**, Lin Wang
+Zipeng Wang,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Lin Wang
 
 **Key Words:** Implicit Neural Representations, Model-based Event-to-Video Reconstruction
 
@@ -122,7 +122,7 @@ Zipeng Wang, **Yunfan LU**, Lin Wang
 <div class='paper-box-text' markdown="1">
 
 ## Towards Robust Event-guided Low-Light Image Enhancement: A Large-Scale Real-World Event-Image Dataset and Novel Approach <span style="color: red;"> Oral 🎤</span>
-Guoqiang Liang, Kanghao Chen, Hangyu Li, **Yunfan LU**, Lin Wang
+Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Lin Wang
 
 **Key Words:** Low-light Enhancement, Real-world dataset
 
@@ -161,7 +161,7 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li, **Yunfan LU**, Lin Wang
 <div class='paper-box-text' markdown="1">
 
 ## Efficient video deblurring guided by motion magnitude
-Yusheng Wang, **Yunfan Lu**, Ye Gao, Lin Wang, Zhihang Zhong, Yinqiang Zheng, Atsushi Yamashita
+Yusheng Wang,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Ye Gao, Lin Wang, Zhihang Zhong, Yinqiang Zheng, Atsushi Yamashita
 
 **Key Words:** Video Deblurring, Motion Magnitude Prior
 
@@ -220,7 +220,7 @@ Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
 <div class='paper-box-text' markdown="1">
 
 ## EventVL: Understand Event Streams via Multimodal Large Language Model
-Pengteng Li, **Yunfan Lu**, Pinghao Song, Wuyang Li, Huizai Yao, Hui Xiong
+Pengteng Li,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Pinghao Song, Wuyang Li, Huizai Yao, Hui Xiong
 
 **Key Words:** Vision Large Language Model, Event Camera
 
@@ -249,7 +249,7 @@ Pengteng Li, **Yunfan Lu**, Pinghao Song, Wuyang Li, Huizai Yao, Hui Xiong
 <div class='paper-box-text' markdown="1">
 
 ## Low-Light Video Enhancement with an Event Camera: A Large-Scale Real-World Dataset, Novel Method, and More
-Kanghao Chen, Guoqiang Liang, Hangyu Li, **Yunfan Lu**, Lin Wang
+Kanghao Chen, Guoqiang Liang, Hangyu Li,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Lin Wang
 
 **Key Words:** Low-light Video Enhancement, Large-scale Dataset
 
@@ -279,7 +279,7 @@ Yunfan Lu, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
 <div class='paper-box-text' markdown="1">
 
 ## Deep learning for event-based vision: A comprehensive survey and benchmarks
-Xu Zheng, Yexin Liu, **Yunfan Lu**, Tongyan Hua, Tianbo Pan, Weiming Zhang, Dacheng Tao, Lin Wang
+Xu Zheng, Yexin Liu,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Tongyan Hua, Tianbo Pan, Weiming Zhang, Dacheng Tao, Lin Wang
 
 **Key Words:** Survey, Event Cameras, Deep Learning, Vision and Robotics
 
@@ -292,7 +292,7 @@ Xu Zheng, Yexin Liu, **Yunfan Lu**, Tongyan Hua, Tianbo Pan, Weiming Zhang, Dach
 <div class='paper-box-text' markdown="1">
 
 ## Vetaverse: Technologies, applications, and visions toward the intersection of metaverse, vehicles, and transportation systems
-Pengyuan Zhou, Jinjing Zhu, Yiting Wang, **Yunfan Lu**, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
+Pengyuan Zhou, Jinjing Zhu, Yiting Wang,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
 
 **Key Words:** Vehicular-Metaverse, Intelligent Transportation Systems, Immersive infotainment
 

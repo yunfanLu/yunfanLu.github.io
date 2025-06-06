@@ -201,6 +201,49 @@ Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
 </div>
 </div>
 
+<!-- Under View -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/2502-see.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## SEE: See Everything Every Time - Adaptive Brightness Adjustment for Broad Light Range Images via Events
+**Yunfan Lu**, Xiaogang Xu, Hao Lu, Yanlin Qian, Pengteng Li, Huizai Yao, Bin Yang, Junyi Li, Qianyi Cai, Weiyu Guo, Hui Xiong
+
+**Key Words:** Brightness Adjustment, Event-based Imaging, Dataset
+
+[**📄 Paper**](https://arxiv.org/pdf/2502.21120),
+[**💻 Code**](https://github.com/yunfanLu/SEE)
+</div>
+</div>
+
+<!-- Under View -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/2501-eventvl.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## EventVL: Understand Event Streams via Multimodal Large Language Model
+Pengteng Li, **Yunfan Lu**, Pinghao Song, Wuyang Li, Huizai Yao, Hui Xiong
+
+**Key Words:** Vision Large Language Model, Event Camera
+
+[**📄 Paper**](https://arxiv.org/pdf/2501.13707)
+</div>
+</div>
+
+
+<!-- Under View -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/2505-event-survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## From Events to Enhancement: A Survey on Event-Based Imaging Technologies
+**Yunfan Lu**, Xiaogang Xu, Pengteng Li, Yusheng Wang, Yi Cui, Huizai Yao, Hui Xiong
+
+**Key Words:** Event-based imaging, Survey
+
+[**📄 Paper**](https://arxiv.org/pdf/2505.05488)
+</div>
+</div>
+
+
+<!-- Under View -->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/14-evlight++.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">

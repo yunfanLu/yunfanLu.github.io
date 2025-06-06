@@ -56,7 +56,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 <div class='paper-box-text' markdown="1">
 
 ## RGB-Event ISP: The Dataset and Benchmark
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Yanlin Qian, Ziyang Rao, Junren Xiao, Liming Chen, Hui Xiong
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Yanlin Qian, Ziyang Rao, Junren Xiao, Liming Chen, Hui Xiong
 
 **Key Words:** Event Camera, Image Signal Processor, Color Correction, Denoising
 
@@ -68,7 +68,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 <div class='paper-box-text' markdown="1">
 
 ## Self-supervised Learning of Event-guided Video Frame Interpolation for Rolling Shutter Frames
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Guoqiang Liang, Lin Wang
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Guoqiang Liang, Lin Wang
 
 **Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
 
@@ -81,7 +81,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 <div class='paper-box-text' markdown="1">
 
 ## Binarized Mamba-Transformer for Lightweight Quad Bayer HybridEVS Demosaicing
-Shiyang Zhou, Haijin Zeng, <span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Tong Shao, Ke Tang, Yongyong Chen, Jie Liu, Jingyong Su
+Shiyang Zhou, Haijin Zeng, <span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Tong Shao, Ke Tang, Yongyong Chen, Jie Liu, Jingyong Su
 
 **Key Words:** Hybrid Camera, Binarized NN, HybridEVS Demosaicing
 
@@ -94,7 +94,7 @@ Shiyang Zhou, Haijin Zeng, <span style="font-weight: bold; color:#004488; text-d
 <div class='paper-box-text' markdown="1">
 
 ## UniINR: Unifying Spatial-Temporal INR for RS Video Correction, Deblur, and Interpolation with an Event Camera
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Guoqiang Liang, Yusheng Wang, Lin Wang, Hui Xiong
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Guoqiang Liang, Yusheng Wang, Lin Wang, Hui Xiong
 
 **Key Words:** Rolling Shutter Correction, Deblurring, Frame Interpolation
 
@@ -109,7 +109,7 @@ Shiyang Zhou, Haijin Zeng, <span style="font-weight: bold; color:#004488; text-d
 <div class='paper-box-text' markdown="1">
 
 ## Revisit Event Generation Model: Self-Supervised Learning of Event-to-Video Reconstruction with Implicit Neural Representations
-Zipeng Wang,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Lin Wang
+Zipeng Wang,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Lin Wang
 
 **Key Words:** Implicit Neural Representations, Model-based Event-to-Video Reconstruction
 
@@ -122,7 +122,7 @@ Zipeng Wang,<span style="font-weight: bold; color:#004488; text-decoration: unde
 <div class='paper-box-text' markdown="1">
 
 ## Towards Robust Event-guided Low-Light Image Enhancement: A Large-Scale Real-World Event-Image Dataset and Novel Approach <span style="color: red;"> Oral 🎤</span>
-Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Lin Wang
+Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Lin Wang
 
 **Key Words:** Low-light Enhancement, Real-world dataset
 
@@ -135,7 +135,7 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: bold; color:#0
 <div class='paper-box-text' markdown="1">
 
 ## Event Camera Demosaicing via Swin Transformer and Pixel-focus Loss
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Yijie Xu, Wenzong MA, Weiyu Guo, Hui Xiong
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Yijie Xu, Wenzong MA, Weiyu Guo, Hui Xiong
 
 **Key Words:** Event Camera Demosaicing, RAW domain
 
@@ -147,7 +147,7 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: bold; color:#0
 <div class='paper-box-text' markdown="1">
 
 ## Learning Spatial-Temporal Implicit Neural Representations for Event-Guided Video Super-Resolution
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Zipeng Wang, Minjie Liu, Hongjian Wang, Lin Wang
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Zipeng Wang, Minjie Liu, Hongjian Wang, Lin Wang
 
 **Key Words:** Video Super-Resolution, Implicit Neural Representations
 
@@ -161,7 +161,7 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: bold; color:#0
 <div class='paper-box-text' markdown="1">
 
 ## Efficient video deblurring guided by motion magnitude
-Yusheng Wang,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Ye Gao, Lin Wang, Zhihang Zhong, Yinqiang Zheng, Atsushi Yamashita
+Yusheng Wang,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Ye Gao, Lin Wang, Zhihang Zhong, Yinqiang Zheng, Atsushi Yamashita
 
 **Key Words:** Video Deblurring, Motion Magnitude Prior
 
@@ -175,7 +175,7 @@ Yusheng Wang,<span style="font-weight: bold; color:#004488; text-decoration: und
 <div class='paper-box-text' markdown="1">
 
 ## Three-Dimensional Model of the Moon with Semantic Information of Craters Based on Chang’e Data
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
 
 **Key Words:** Chang E Dataset, 3D model of the Moon, Crater Information
 
@@ -192,7 +192,7 @@ Yusheng Wang,<span style="font-weight: bold; color:#004488; text-decoration: und
 <div class='paper-box-text' markdown="1">
 
 ## HR-INR: Continuous Space-Time Video Super-Resolution via Event Camera
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Zipeng Wang, Yusheng Wang, Hui Xiong
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Zipeng Wang, Yusheng Wang, Hui Xiong
 
 **Key Words:** Continuous Space-time Video Super-resolution, Event Temporal Pyramid Representation
 
@@ -206,7 +206,7 @@ Yusheng Wang,<span style="font-weight: bold; color:#004488; text-decoration: und
 <div class='paper-box-text' markdown="1">
 
 ## SEE: See Everything Every Time - Adaptive Brightness Adjustment for Broad Light Range Images via Events
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Xiaogang Xu, Hao Lu, Yanlin Qian, Pengteng Li, Huizai Yao, Bin Yang, Junyi Li, Qianyi Cai, Weiyu Guo, Hui Xiong
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Xiaogang Xu, Hao Lu, Yanlin Qian, Pengteng Li, Huizai Yao, Bin Yang, Junyi Li, Qianyi Cai, Weiyu Guo, Hui Xiong
 
 **Key Words:** Brightness Adjustment, Event-based Imaging, Dataset
 
@@ -220,7 +220,7 @@ Yusheng Wang,<span style="font-weight: bold; color:#004488; text-decoration: und
 <div class='paper-box-text' markdown="1">
 
 ## EventVL: Understand Event Streams via Multimodal Large Language Model
-Pengteng Li,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Pinghao Song, Wuyang Li, Huizai Yao, Hui Xiong
+Pengteng Li,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Pinghao Song, Wuyang Li, Huizai Yao, Hui Xiong
 
 **Key Words:** Vision Large Language Model, Event Camera
 
@@ -234,7 +234,7 @@ Pengteng Li,<span style="font-weight: bold; color:#004488; text-decoration: unde
 <div class='paper-box-text' markdown="1">
 
 ## From Events to Enhancement: A Survey on Event-Based Imaging Technologies
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Xiaogang Xu, Pengteng Li, Yusheng Wang, Yi Cui, Huizai Yao, Hui Xiong
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Xiaogang Xu, Pengteng Li, Yusheng Wang, Yi Cui, Huizai Yao, Hui Xiong
 
 **Key Words:** Event-based imaging, Survey
 
@@ -249,7 +249,7 @@ Pengteng Li,<span style="font-weight: bold; color:#004488; text-decoration: unde
 <div class='paper-box-text' markdown="1">
 
 ## Low-Light Video Enhancement with an Event Camera: A Large-Scale Real-World Dataset, Novel Method, and More
-Kanghao Chen, Guoqiang Liang, Hangyu Li,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Lin Wang
+Kanghao Chen, Guoqiang Liang, Hangyu Li,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Lin Wang
 
 **Key Words:** Low-light Video Enhancement, Large-scale Dataset
 
@@ -264,7 +264,7 @@ Kanghao Chen, Guoqiang Liang, Hangyu Li,<span style="font-weight: bold; color:#0
 <div class='paper-box-text' markdown="1">
 
 ## Priors in Deep Image Restoration and Enhancement: A Survey
-<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
 
 **Key Words:** Survey, Image Restoration and Enhancement, Priors Analysis
 
@@ -279,7 +279,7 @@ Kanghao Chen, Guoqiang Liang, Hangyu Li,<span style="font-weight: bold; color:#0
 <div class='paper-box-text' markdown="1">
 
 ## Deep learning for event-based vision: A comprehensive survey and benchmarks
-Xu Zheng, Yexin Liu,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Tongyan Hua, Tianbo Pan, Weiming Zhang, Dacheng Tao, Lin Wang
+Xu Zheng, Yexin Liu,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Tongyan Hua, Tianbo Pan, Weiming Zhang, Dacheng Tao, Lin Wang
 
 **Key Words:** Survey, Event Cameras, Deep Learning, Vision and Robotics
 
@@ -292,7 +292,7 @@ Xu Zheng, Yexin Liu,<span style="font-weight: bold; color:#004488; text-decorati
 <div class='paper-box-text' markdown="1">
 
 ## Vetaverse: Technologies, applications, and visions toward the intersection of metaverse, vehicles, and transportation systems
-Pengyuan Zhou, Jinjing Zhu, Yiting Wang,<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
+Pengyuan Zhou, Jinjing Zhu, Yiting Wang,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
 
 **Key Words:** Vehicular-Metaverse, Intelligent Transportation Systems, Immersive infotainment
 

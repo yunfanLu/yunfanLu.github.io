@@ -56,7 +56,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 <div class='paper-box-text' markdown="1">
 
 ## RGB-Event ISP: The Dataset and Benchmark
-**Yunfan LU**, Yanlin Qian, Ziyang Rao, Junren Xiao, Liming Chen, Hui Xiong
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Yanlin Qian, Ziyang Rao, Junren Xiao, Liming Chen, Hui Xiong
 
 **Key Words:** Event Camera, Image Signal Processor, Color Correction, Denoising
 
@@ -68,7 +68,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 <div class='paper-box-text' markdown="1">
 
 ## Self-supervised Learning of Event-guided Video Frame Interpolation for Rolling Shutter Frames
-Yunfan Lu, Guoqiang Liang, Lin Wang
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Guoqiang Liang, Lin Wang
 
 **Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
 
@@ -81,7 +81,7 @@ Yunfan Lu, Guoqiang Liang, Lin Wang
 <div class='paper-box-text' markdown="1">
 
 ## Binarized Mamba-Transformer for Lightweight Quad Bayer HybridEVS Demosaicing
-Shiyang Zhou, Haijin Zeng, Yunfan Lu, Tong Shao, Ke Tang, Yongyong Chen, Jie Liu, Jingyong Su
+Shiyang Zhou, Haijin Zeng, <span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Tong Shao, Ke Tang, Yongyong Chen, Jie Liu, Jingyong Su
 
 **Key Words:** Hybrid Camera, Binarized NN, HybridEVS Demosaicing
 
@@ -94,7 +94,7 @@ Shiyang Zhou, Haijin Zeng, Yunfan Lu, Tong Shao, Ke Tang, Yongyong Chen, Jie Liu
 <div class='paper-box-text' markdown="1">
 
 ## UniINR: Unifying Spatial-Temporal INR for RS Video Correction, Deblur, and Interpolation with an Event Camera
-**Yunfan LU**, Guoqiang Liang, Yusheng Wang, Lin Wang, Hui Xiong
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Guoqiang Liang, Yusheng Wang, Lin Wang, Hui Xiong
 
 **Key Words:** Rolling Shutter Correction, Deblurring, Frame Interpolation
 
@@ -135,7 +135,7 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: bold; color:#0
 <div class='paper-box-text' markdown="1">
 
 ## Event Camera Demosaicing via Swin Transformer and Pixel-focus Loss
-**Yunfan LU**, Yijie Xu, Wenzong MA, Weiyu Guo, Hui Xiong
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Yijie Xu, Wenzong MA, Weiyu Guo, Hui Xiong
 
 **Key Words:** Event Camera Demosaicing, RAW domain
 
@@ -147,7 +147,7 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: bold; color:#0
 <div class='paper-box-text' markdown="1">
 
 ## Learning Spatial-Temporal Implicit Neural Representations for Event-Guided Video Super-Resolution
-**Yunfan Lu**, Zipeng Wang, Minjie Liu, Hongjian Wang, Lin Wang
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Zipeng Wang, Minjie Liu, Hongjian Wang, Lin Wang
 
 **Key Words:** Video Super-Resolution, Implicit Neural Representations
 
@@ -175,7 +175,7 @@ Yusheng Wang,<span style="font-weight: bold; color:#004488; text-decoration: und
 <div class='paper-box-text' markdown="1">
 
 ## Three-Dimensional Model of the Moon with Semantic Information of Craters Based on Chang’e Data
-Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
 
 **Key Words:** Chang E Dataset, 3D model of the Moon, Crater Information
 
@@ -192,7 +192,7 @@ Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
 <div class='paper-box-text' markdown="1">
 
 ## HR-INR: Continuous Space-Time Video Super-Resolution via Event Camera
-**Yunfan Lu**, Zipeng Wang, Yusheng Wang, Hui Xiong
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Zipeng Wang, Yusheng Wang, Hui Xiong
 
 **Key Words:** Continuous Space-time Video Super-resolution, Event Temporal Pyramid Representation
 
@@ -206,7 +206,7 @@ Yunfan Lu, Yifan Hu, Jun Xiao, Lupeng Liu, Long Zhang, Ying Wang
 <div class='paper-box-text' markdown="1">
 
 ## SEE: See Everything Every Time - Adaptive Brightness Adjustment for Broad Light Range Images via Events
-**Yunfan Lu**, Xiaogang Xu, Hao Lu, Yanlin Qian, Pengteng Li, Huizai Yao, Bin Yang, Junyi Li, Qianyi Cai, Weiyu Guo, Hui Xiong
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Xiaogang Xu, Hao Lu, Yanlin Qian, Pengteng Li, Huizai Yao, Bin Yang, Junyi Li, Qianyi Cai, Weiyu Guo, Hui Xiong
 
 **Key Words:** Brightness Adjustment, Event-based Imaging, Dataset
 
@@ -234,7 +234,7 @@ Pengteng Li,<span style="font-weight: bold; color:#004488; text-decoration: unde
 <div class='paper-box-text' markdown="1">
 
 ## From Events to Enhancement: A Survey on Event-Based Imaging Technologies
-**Yunfan Lu**, Xiaogang Xu, Pengteng Li, Yusheng Wang, Yi Cui, Huizai Yao, Hui Xiong
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Xiaogang Xu, Pengteng Li, Yusheng Wang, Yi Cui, Huizai Yao, Hui Xiong
 
 **Key Words:** Event-based imaging, Survey
 
@@ -264,7 +264,7 @@ Kanghao Chen, Guoqiang Liang, Hangyu Li,<span style="font-weight: bold; color:#0
 <div class='paper-box-text' markdown="1">
 
 ## Priors in Deep Image Restoration and Enhancement: A Survey
-Yunfan Lu, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
+<span style="font-weight: bold; color:#004488; text-decoration: underline;">Yunfan Lu</span>, Yiqi Lin, Hao Wu, Yunhao Luo, Xu Zheng, Hui Xiong, Lin Wang
 
 **Key Words:** Survey, Image Restoration and Enhancement, Priors Analysis
 

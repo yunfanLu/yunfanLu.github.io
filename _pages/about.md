@@ -72,7 +72,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 
 **Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
 
-[**📄 Paper**](https://arxiv.org/pdf/2306.15507),[**💻 Code**](https://github.com/yunfanLu/Self-EvRSVFI) [![GitHub stars](https://img.shields.io/github/stars/yunfanLu/Self-EvRSVFI?style=social)](https://github.com/yunfanLu/Self-EvRSVFI)
+[**📄 Paper**](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11021682),[**💻 Code**](https://github.com/yunfanLu/Self-EvRSVFI) [![GitHub stars](https://img.shields.io/github/stars/yunfanLu/Self-EvRSVFI?style=social)](https://github.com/yunfanLu/Self-EvRSVFI)
 </div>
 </div>
 

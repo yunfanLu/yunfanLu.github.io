@@ -29,7 +29,7 @@ I earned my master's degree from the University of Chinese Academy of Sciences u
 In industry, I gained experience with [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), [Dr. Ye Gao](https://openreview.net/profile?id=~Ye_Gao1) and [Dr. LiChao Huang](https://scholar.google.com/citations?user=F2e_jZMAAAAJ&hl=en), focusing on computational photography for mobile devices. My passion for imaging technology has driven my work across both academia and industry.
 
 <span style="color: #CC0000;">
-As I enter my final Ph.D. year in 2025, I seek visiting student opportunities and plan to pursue a postdoc in 2026.
+<!-- As I enter my final Ph.D. year in 2025, I seek visiting student opportunities and plan to pursue a postdoc in 2026. -->
   
 Feel free to reach out for discussions and collaborations. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0toinf`.
 

@@ -28,9 +28,7 @@ My long-term objective is to develop imaging systems for robots that emulate the
 I earned my master's degree from the University of Chinese Academy of Sciences under the supervision of [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I received the China National Scholarship (top 0.8%). I was also a visiting student at INRIA, Paris. During my bachelor's at NUST, I was awarded a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
 In industry, I gained experience with [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), [Dr. Ye Gao](https://openreview.net/profile?id=~Ye_Gao1) and [Dr. LiChao Huang](https://scholar.google.com/citations?user=F2e_jZMAAAAJ&hl=en), focusing on computational photography for mobile devices. My passion for imaging technology has driven my work across both academia and industry.
 
-<span style="color: #CC0000;">
-<!-- As I enter my final Ph.D. year in 2025, I seek visiting student opportunities and plan to pursue a postdoc in 2026. -->
-  
+ 
 Feel free to reach out for discussions and collaborations. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0toinf`.
 
 

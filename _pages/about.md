@@ -47,7 +47,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 
 
 # 🌟 Public Service
-- I have served as a reviewer for **TPAMI, IJCV, TMM, CVPR, ICCV, ECCV, NIPS, ICLR,** and **ICASSP**.
+- I have served as a reviewer for **TPAMI, IJCV, TIP, TMM, CVPR, ICCV, ECCV, NIPS, ICLR, ICML, AAAI, IJCAI, ACM-MM, ICASSP**.
   - Awarded the 2024 Reviewer Certificate by Kyoung Mu Lee, the Editor-in-Chief  of IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), for peer review contributions.
 
 

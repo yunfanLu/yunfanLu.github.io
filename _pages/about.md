@@ -60,7 +60,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 
 **Key Words:** Continuous Space-time Video Super-resolution, Event Temporal Pyramid Representation
 
-[**📄 Paper**](https://www.mdpi.com/1424-8220/21/3/959),
+[**📄 Paper**](https://arxiv.org/pdf/2405.13389),
 [**💻 Code**](https://github.com/yunfanLu/HR-INR)[![GitHub stars](https://img.shields.io/github/stars/yunfanLu/HR-INR?style=social)](https://github.com/yunfanLu/HR-INR)
 </div>
 </div>

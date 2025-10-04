@@ -111,7 +111,7 @@ Kanghao Chen\*, Guoqiang Liang\*, <span style="font-weight: 600; color: #1a237e;
 <div class='paper-box-text' markdown="1">
 
 ## Self-supervised Learning of Event-guided Video Frame Interpolation for Rolling Shutter Frames
-<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Guoqiang Liang, Lin Wang
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu*</span>, Guoqiang Liang\*, Lin Wang
 
 **Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
 

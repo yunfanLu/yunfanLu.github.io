@@ -84,7 +84,7 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 <div class='paper-box-text' markdown="1">
 
 ## Low-Light Video Enhancement with an Event Camera: A Large-Scale Real-World Dataset, Novel Method, and More
-Kanghao Chen*, Guoqiang Liang*, <span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu*</span>, Hangyu Li, Lin Wang
+Kanghao Chen\*, Guoqiang Liang\*, <span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu*</span>, Hangyu Li, Lin Wang
 
 **Key Words:** Low-light Video Enhancement, Large-scale Dataset
 

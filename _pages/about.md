@@ -34,6 +34,8 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 
 
 # 🔥 News
+- *2025.10*: &nbsp;🎉🎉 Two paper accepted at **IJCV**!
+- *2025.09*: &nbsp;🎉🎉 One paper accepted at **IEEE TPAMI**!
 - *2025.05*: &nbsp;🎉🎉 One paper accepted at **IEEE TVCG**!
 - *2025.03*: &nbsp;🎉🎉 One paper accepted at **CVPR 2025**!
 - *2025.01*: &nbsp;🎉🎉 One paper accepted at **ICLR 2025**!
@@ -49,6 +51,49 @@ Feel free to reach out for discussions and collaborations. Email: `ylu066@connec
 
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV</div><img src='images/8-hrinr.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## HR-INR: Continuous Space-Time Video Super-Resolution via Event Camera
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Zipeng Wang, Yusheng Wang, Hui Xiong
+
+**Key Words:** Continuous Space-time Video Super-resolution, Event Temporal Pyramid Representation
+
+[**📄 Paper**](https://www.mdpi.com/1424-8220/21/3/959),
+[**💻 Code**](https://github.com/yunfanLu/HR-INR)[![GitHub stars](https://img.shields.io/github/stars/yunfanLu/HR-INR?style=social)](https://github.com/yunfanLu/HR-INR)
+</div>
+</div>
+
+<!-- Under View -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV</div><img src='images/2502-see.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## SEE: See Everything Every Time - Adaptive Brightness Adjustment for Broad Light Range Images via Events
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Xiaogang Xu, Hao Lu, Yanlin Qian, Pengteng Li, Huizai Yao, Bin Yang, Junyi Li, Qianyi Cai, Weiyu Guo, Hui Xiong
+
+**Key Words:** Brightness Adjustment, Event-based Imaging, Dataset
+
+[**📄 Paper**](https://arxiv.org/pdf/2502.21120),
+[**💻 Code**](https://github.com/yunfanLu/SEE)[![GitHub stars](https://img.shields.io/github/stars/yunfanLu/SEE?style=social)](https://github.com/yunfanLu/SEE)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI</div><img src='images/14-evlight++.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Low-Light Video Enhancement with an Event Camera: A Large-Scale Real-World Dataset, Novel Method, and More
+Kanghao Chen*, Guoqiang Liang*, <span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu*</span>, Hangyu Li, Lin Wang
+
+**Key Words:** Low-light Video Enhancement, Large-scale Dataset
+
+[**📄 Paper**](https://arxiv.org/pdf/2408.16254),
+[**💻 Code**](https://github.com/EthanLiang99/EvLight)
+[![GitHub stars](https://img.shields.io/github/stars/EthanLiang99/EvLight?style=social)](https://github.com/EthanLiang99/EvLight)
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><img src='images/0-iclr25-rgbe-isp.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -185,33 +230,6 @@ Yusheng Wang,<span style="font-weight: 600; color: #1a237e; text-decoration: und
 <!--  -->
 # 📑 Underviewed Papers
 
-<!-- Under View -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/8-hrinr.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-## HR-INR: Continuous Space-Time Video Super-Resolution via Event Camera
-<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Zipeng Wang, Yusheng Wang, Hui Xiong
-
-**Key Words:** Continuous Space-time Video Super-resolution, Event Temporal Pyramid Representation
-
-[**📄 Paper**](https://www.mdpi.com/1424-8220/21/3/959),
-[**💻 Code**](https://github.com/yunfanLu/HR-INR)
-</div>
-</div>
-
-<!-- Under View -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/2502-see.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-## SEE: See Everything Every Time - Adaptive Brightness Adjustment for Broad Light Range Images via Events
-<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Xiaogang Xu, Hao Lu, Yanlin Qian, Pengteng Li, Huizai Yao, Bin Yang, Junyi Li, Qianyi Cai, Weiyu Guo, Hui Xiong
-
-**Key Words:** Brightness Adjustment, Event-based Imaging, Dataset
-
-[**📄 Paper**](https://arxiv.org/pdf/2502.21120),
-[**💻 Code**](https://github.com/yunfanLu/SEE)
-</div>
-</div>
 
 <!-- Under View -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/2501-eventvl.png' alt="sym" width="100%"></div></div>
@@ -240,22 +258,6 @@ Pengteng Li,<span style="font-weight: 600; color: #1a237e; text-decoration: unde
 </div>
 </div>
 
-
-<!-- Under View -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/14-evlight++.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-## Low-Light Video Enhancement with an Event Camera: A Large-Scale Real-World Dataset, Novel Method, and More
-Kanghao Chen, Guoqiang Liang, Hangyu Li,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Lin Wang
-
-**Key Words:** Low-light Video Enhancement, Large-scale Dataset
-
-[**📄 Paper**](https://arxiv.org/pdf/2408.16254),
-[**💻 Code**](https://github.com/EthanLiang99/EvLight)
-[![GitHub stars](https://img.shields.io/github/stars/EthanLiang99/EvLight?style=social)](https://github.com/EthanLiang99/EvLight)
-</div>
-</div>
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/10-prior-survey.png' alt="sym" width="100%"></div></div>

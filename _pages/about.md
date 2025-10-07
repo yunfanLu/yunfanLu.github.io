@@ -89,7 +89,7 @@ Kanghao Chen\*, Guoqiang Liang\*, <span style="font-weight: 600; color: #1a237e;
 
 **Key Words:** Low-light Video Enhancement, Large-scale Dataset
 
-[**📄 Paper**](https://arxiv.org/pdf/2408.16254),
+[**📄 Paper**](https://ieeexplore.ieee.org/document/11192751),
 [**💻 Code**](https://github.com/EthanLiang99/EvLight)
 [![GitHub stars](https://img.shields.io/github/stars/EthanLiang99/EvLight?style=social)](https://github.com/EthanLiang99/EvLight)
 </div>

@@ -40,6 +40,7 @@ GEM
     faraday-net_http (1.0.1)
     faraday-net_http_persistent (1.1.0)
     ffi (1.17.0)
+    ffi (1.17.0-arm64-darwin)
     forwardable-extended (2.6.0)
     gemoji (3.0.1)
     github-pages (232)
@@ -274,6 +275,7 @@ GEM
     zeitwerk (2.4.2)
 
 PLATFORMS
+  arm64-darwin-23
   universal-darwin-19
   x86_64-linux
 

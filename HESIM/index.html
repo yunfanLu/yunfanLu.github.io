@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hybrid Event–Frame Sensors: Modeling, Calibration, and Simulation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --fg: #111111;
+      --accent: #0055aa;
+      --muted: #777777;
+      --border: #e0e0e0;
+      --code-bg: #f5f5f5;
+      --card-bg: #ffffff;
+      --max-width: 960px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Open Sans", sans-serif;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: var(--max-width);
+      width: 100%;
+      padding: 32px 16px 64px 16px;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    h1, h2, h3 {
+      font-family: "Segoe UI", "Roboto", system-ui, -apple-system, sans-serif;
+      font-weight: 600;
+      margin: 0 0 10px 0;
+      line-height: 1.25;
+    }
+
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    h2 { font-size: 1.4rem; margin-top: 26px; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+    h3 { font-size: 1.1rem; margin-top: 18px; }
+
+    p { margin: 0 0 10px 0; font-size: 0.94rem; }
+
+    .tagline {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .header-block {
+      background: var(--card-bg);
+      border-radius: 14px;
+      padding: 20px 18px 18px 18px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .authors { font-size: 0.9rem; margin-bottom: 4px; }
+    .affiliations { font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }
+    .venue { font-size: 0.85rem; font-weight: 500; margin-bottom: 6px; }
+
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .pill-link {
+      font-size: 0.8rem;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pill-link span.label { font-weight: 500; }
+    .pill-link span.status { font-size: 0.75rem; color: var(--muted); }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      margin-right: 6px;
+    }
+
+    .section-card {
+      background: var(--card-bg);
+      border-radius: 14px;
+      padding: 18px 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+      border: 1px solid var(--border);
+      margin-top: 16px;
+    }
+
+    .abstract-text { font-size: 0.94rem; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .two-col { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    figure {
+      margin: 14px 0;
+      text-align: center;
+    }
+
+    figure img {
+      max-width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fdfdfd;
+    }
+
+    figcaption {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    .placeholder-note {
+      margin-top: 2px;
+      font-size: 0.78rem;
+      color: #999999;
+      font-style: italic;
+    }
+
+    .method-steps,
+    .metrics-list {
+      font-size: 0.9rem;
+      padding-left: 16px;
+      margin: 6px 0 0 0;
+    }
+
+    .method-steps li,
+    .metrics-list li {
+      margin-bottom: 4px;
+    }
+
+    pre {
+      background: var(--code-bg);
+      border-radius: 8px;
+      padding: 10px 12px;
+      overflow-x: auto;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      border: 1px solid var(--border);
+    }
+
+    code {
+      font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    .mini-nav {
+      margin-top: 8px;
+      font-size: 0.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--muted);
+    }
+
+    .mini-nav a { color: var(--muted); }
+    .mini-nav a:hover { text-decoration: underline; color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+
+  <!-- HEADER -->
+  <header class="header-block">
+    <div class="tagline">Hybrid Event–Frame Imaging • Noise Modeling • Simulation</div>
+    <h1>Hybrid Event–Frame Sensors: Modeling, Calibration, and Simulation</h1>
+
+    <p class="authors">
+      Yunfan LU<sup>1,2</sup>,
+      Nico Messikommer<sup>2</sup>,
+      Xiaogang Xu<sup>3</sup>,
+      Liming Chen<sup>4</sup>,
+      Yuhan Chen<sup>1</sup>,
+      Nikola Zubic<sup>2</sup>,
+      Davide Scaramuzza<sup>2</sup>,
+      Hui Xiong<sup>1</sup>
+    </p>
+
+    <p class="affiliations">
+      <sup>1</sup>AI Thrust HKUST(GZ) ·
+      <sup>2</sup>Robotics and Perception Group, University of Zurich ·
+      <sup>3</sup>CUHK ·
+      <sup>4</sup>AlpsenTek
+    </p>
+
+    <div class="links-row">
+      <a class="pill-link" href="https://yunfanlu.github.io/HESIM" target="_blank" rel="noopener noreferrer">
+        <span class="label">Project Page</span>
+      </a>
+      <a class="pill-link" href="#" target="_blank" rel="noopener noreferrer">
+        <span class="label">Paper (PDF)</span>
+      </a>
+      <a class="pill-link" href="#" target="_blank" rel="noopener noreferrer">
+        <span class="label">Code (H-ESIM)</span>
+      </a>
+    </div>
+
+    <div class="mini-nav">
+      <a href="#abstract">Abstract</a> ·
+      <a href="#method">Method</a> ·
+      <a href="#results">Results</a> ·
+      <a href="#citation">Citation</a>
+    </div>
+  </header>
+
+        <div>
+        <figure>
+          <img src="images/hesim/1-CoverFigure.jpg" alt="Hybrid sensor layout and unified modeling–calibration–simulation framework">
+          <figcaption>
+            Overview: interleaved APS/EVS pixels (Quad-Bayer example), unified
+            noise model, joint calibration, H-ESIM simulator, and downstream
+            tasks such as frame interpolation and deblurring.
+            <div class="placeholder-note">Placeholder for: images/hesim/1-CoverFigure.jpg</div>
+          </figcaption>
+        </figure>
+      </div>
+
+  <!-- COVER FIGURE + ABSTRACT -->
+  <section class="section-card">
+      <div>
+        <h2 id="abstract">Abstract</h2>
+        <p class="abstract-text">
+          Hybrid event–frame sensors place an APS and an EVS on the same chip,
+          combining high dynamic range and low latency events with dense intensity
+          frames. However, the mixed circuit introduces complex, poorly modeled
+          noise in both modalities.
+        </p>
+        <p class="abstract-text">
+          We propose a unified statistical noise model that jointly describes APS
+          and EVS, covering photon shot, dark current, fixed-pattern and
+          quantization noise, and linking event noise to illumination. Based on
+          this model, we build a calibration pipeline on real hybrid sensors and
+          introduce <strong>H-ESIM</strong>, a simulator that generates RAW frames
+          and events with calibrated noise.
+        </p>
+        <p class="abstract-text">
+          Experiments on two industrial hybrid sensors show that our model fits
+          measured noise well and that networks trained or fine-tuned on H-ESIM
+          generalize to real data for video interpolation and deblurring.
+        </p>
+      </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="section-card" id="method">
+    <h2>Method</h2>
+
+    <h3>Unified Noise Model</h3>
+    <p>
+      APS and EVS share the same latent signal \(I_c(t)\). APS integrates
+      \(I_c\) over exposure to produce RAW intensity, while EVS reads
+      log-intensity differences and fires events when the change exceeds a
+      threshold.
+    </p>
+
+    <figure>
+      <img src="images/hesim/2-APS-Noise-Calibration-Pixel-Circuit.jpg" alt="Hybrid sensor imaging pipeline and pixel circuits">
+      <figcaption>
+        Imaging pipeline and pixel circuits: APS path with shot, dark-current,
+        row, black-level and quantization noise; EVS path with logarithmic
+        front-end and comparator driven by the same photodiode.
+        <div class="placeholder-note">Placeholder for: images/hesim/2-APS-Noise-Calibration-Pixel-Circuit.jpg</div>
+      </figcaption>
+    </figure>
+
+    <ul class="method-steps">
+      <li>APS output is modeled as \(I_c\) plus illumination-, exposure- and fixed-dependent noise.</li>
+      <li>EVS voltage differences are decomposed into signal and Gaussian noise terms.</li>
+      <li>ON/OFF event probabilities are expressed with the Q-function of the signal-to-noise ratio.</li>
+    </ul>
+
+    <h3>Calibration from Real Sensors</h3>
+    <p>
+      We collect dark and static illuminated scenes under varied exposure times
+      on two hybrid sensors (GEN2 and Eiger). APS calibration recovers clean
+      intensity and per-position variance; EVS calibration uses APS intensity
+      as a proxy for brightness to fit an intensity-dependent noise model.
+    </p>
+
+    <figure>
+      <img src="images/hesim/7-HESIM.jpg" alt="Key steps of the H-ESIM simulator">
+      <figcaption>
+        H-ESIM: inverse color mapping from 3200&nbsp;fps sRGB, APS noise
+        injection with calibrated variance, and EVS simulation by mapping
+        intensity to voltage, computing event probabilities and sampling
+        events.
+        <div class="placeholder-note">Placeholder for: images/hesim/7-HESIM.jpg</div>
+      </figcaption>
+    </figure>
+
+    <h3>H-ESIM Simulator</h3>
+    <p>
+      Given high-frame-rate video, H-ESIM synthesizes noisy RAW frames and
+      events. APS synthesis uses an sRGB→RAW inverse pipeline plus calibrated
+      noise and quantization. EVS synthesis maps intensity to voltage and uses
+      calibrated thresholds and noise parameters to sample ON/OFF events.
+    </p>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="section-card" id="results">
+    <h2>Results</h2>
+
+    <h3>Noise Calibration</h3>
+    <p>
+      APS calibration shows that hybrid layouts amplify row and fixed-pattern
+      noise and that variance depends on brightness, exposure and CFA position.
+      A second-order variance model matches measured noise across GEN2 and
+      Eiger.
+    </p>
+
+    <figure>
+      <img src="images/hesim/3-APS-Noise-Calibration-Light.jpg" alt="APS noise calibration on GEN2 and Eiger">
+      <figcaption>
+        APS noise calibration on GEN2 and Eiger: fixed components, variance maps,
+        and model vs. measurement comparison.
+        <div class="placeholder-note">Placeholder for: images/hesim/3-APS-Noise-Calibration-Light.jpg</div>
+      </figcaption>
+    </figure>
+
+    <p>
+      EVS calibration confirms that noise event probability grows with
+      brightness and follows the Q-function prediction, with polarity asymmetry
+      explained by threshold–brightness coupling.
+    </p>
+
+    <figure>
+      <img src="images/hesim/6-EVS-Noise-Calibration-Shot.jpg" alt="Noise events on GEN2 and Eiger">
+      <figcaption>
+        EVS noise analysis: event-probability maps, log-scale histograms and
+        ON/OFF balance in dark and illuminated conditions.
+        <div class="placeholder-note">Placeholder for: images/hesim/6-EVS-Noise-Calibration-Shot.jpg</div>
+      </figcaption>
+    </figure>
+
+    <h3>Simulation Quality</h3>
+    <p>
+      From high-speed RGB videos, H-ESIM generates RAW frames under different
+      exposures and matching events, with events aligning to motion edges and
+      staying sparse in static regions.
+    </p>
+
+    <figure>
+      <img src="images/hesim/10-SimulateExamples.jpg" alt="Simulation examples of RAW frames and events">
+      <figcaption>
+        Simulation examples: sharp and motion-blurred RAW frames and their
+        corresponding event streams under varying exposure.
+        <div class="placeholder-note">Placeholder for: images/hesim/10-SimulateExamples.jpg</div>
+      </figcaption>
+    </figure>
+
+    <h3>Downstream Tasks</h3>
+    <p>
+      We evaluate temporal and spatial tasks on real hybrid data: video frame
+      interpolation (TimeLens, CBMNet, TimeLens-XL, HR-INR) and RAW deblurring
+      (eSL, MADE, EFNet). Models fine-tuned on H-ESIM show sharper details and
+      better perceptual scores.
+    </p>
+
+    <figure>
+      <img src="images/hesim/11-VFI-VIS.jpg" alt="Frame interpolation on hybrid inputs">
+      <figcaption>
+        Frame interpolation: HR-INR fine-tuned on H-ESIM reduces ghosting and
+        recovers sharper structures on Eiger/GEN2 sequences.
+        <div class="placeholder-note">Placeholder for: images/hesim/11-VFI-VIS.jpg</div>
+      </figcaption>
+    </figure>
+
+  <section class="section-card" id="citation">
+    <h2>Citation</h2>
+    <p>If you find this work useful, please cite:</p>
+    <pre><code>@article{lu2025hybrid,
+  title   = {Hybrid Event--Frame Sensors: Modeling, Calibration, and Simulation},
+  author  = {Yunfan Lu and Nico Messikommer and Xiaogang Xu and Liming Chen
+             and Yuhan Chen and Nikola Zubic and Davide Scaramuzza and Hui Xiong},
+  note    = {Preprint},
+  year    = {2025}
+}</code></pre>
+  </section>
+
+</main>
+</body>
+</html>

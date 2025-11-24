@@ -17,23 +17,24 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-👋 Hi, I’m **Yunfan Lu**, a final-year Ph.D. student at **HKUST (GZ)**, advised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en).
-🔬 I’m currently a **visiting researcher** at the [Robotics and Perception Group (RPG)](https://rpg.ifi.uzh.ch/people.html), led by [Prof. Davide Scaramuzza](https://rpg.ifi.uzh.ch/people_scaramuzza.html), at the **University of Zurich**.
-🤝 I also collaborate closely with [Prof. Yusheng Wang](https://ywang-robot.com/) at the University of Tokyo, [Dr. Xiaogang Xu](https://xuxiaogang.com/) at CUHK and [Dr. Yanlin Qian](https://scholar.google.co.uk/citations?user=EMnEhLIAAAAJ&hl=en) at Tampere University.
+👋 Hi, I’m **Yunfan Lu**, a final-year Ph.D. student at **HKUST (GZ)**, advised by [Prof. Hui Xiong (Fellow of AAAS, AAAI and IEEE)](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en).
+I previously served as a **visiting researcher** at the [Robotics and Perception Group (RPG)](https://rpg.ifi.uzh.ch/people.html), led by [Prof. Davide Scaramuzza](https://rpg.ifi.uzh.ch/people_scaramuzza.html), at the **University of Zurich**.
+I also collaborate closely with [Prof. Yusheng Wang](https://ywang-robot.com/) at the University of Tokyo, [Dr. Xiaogang Xu](https://xuxiaogang.com/) at CUHK and [Dr. Yanlin Qian](https://scholar.google.co.uk/citations?user=EMnEhLIAAAAJ&hl=en) at Tampere University.
 
 My research centers on **event-based vision and computational imaging**, with a focus on challenges, *e.g.,* HDR, low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution.
-<span style="color: #CC0000; font-style: italic;">
+<span style="color: #993388; font-style: italic;">
 My long-term objective is to develop imaging systems for robots that emulate the agility of biological vision by designing an integrated approach that includes optical structures, sensor technology, and advanced imaging algorithms.</span>
 
 I earned my master's degree from the University of Chinese Academy of Sciences under the supervision of [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I received the China National Scholarship (top 0.8%). I was also a visiting student at INRIA, Paris. During my bachelor's at NUST, I was awarded a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
 In industry, I gained experience with [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), [Dr. Ye Gao](https://openreview.net/profile?id=~Ye_Gao1) and [Dr. LiChao Huang](https://scholar.google.com/citations?user=F2e_jZMAAAAJ&hl=en), focusing on computational photography for mobile devices. My passion for imaging technology has driven my work across both academia and industry.
 
- 
+
 Feel free to reach out for discussions and collaborations. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0toinf`.
 
 
 
 # 🔥 News
+- *2025.11*: &nbsp;🎉🎉 Two papers accepted: one at **AAAI 2025** and one at **IEEE T-AI**.!
 - *2025.10*: &nbsp;🎉🎉 Two paper accepted at **IJCV**!
 - *2025.09*: &nbsp;🎉🎉 One paper accepted at **IEEE TPAMI**!
 - *2025.05*: &nbsp;🎉🎉 One paper accepted at **IEEE TVCG**!
@@ -201,7 +202,12 @@ Guoqiang Liang, Kanghao Chen, Hangyu Li,<span style="font-weight: 600; color: #1
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><img src='images/6-eccv22-mmp.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'>
+  <div class='paper-box-image'><div>
+  <div class="badge">ECCV 2022</div>
+    <img src='images/6-eccv22-mmp.png' alt="sym" width="100%">
+  </div>
+  </div>
 <div class='paper-box-text' markdown="1">
 
 ## Efficient video deblurring guided by motion magnitude
@@ -211,6 +217,18 @@ Yusheng Wang,<span style="font-weight: 600; color: #1a237e; text-decoration: und
 
 [**📄 Paper**](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136790403.pdf),
 [**💻 Code**](https://github.com/sollynoay/MMP-RNN) [![GitHub stars](https://img.shields.io/github/stars/sollynoay/MMP-RNN?style=social)](https://github.com/sollynoay/MMP-RNN)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE T-AI</div><img src='images/12-vmeta-survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Vetaverse: Technologies, applications, and visions toward the intersection of metaverse, vehicles, and transportation systems
+Pengyuan Zhou, Jinjing Zhu, Yiting Wang,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
+
+**Key Words:** Vehicular-Metaverse, Intelligent Transportation Systems, Immersive infotainment
+
+[**📄 Paper**](https://arxiv.org/pdf/2210.15109)
 </div>
 </div>
 
@@ -226,6 +244,7 @@ Yusheng Wang,<span style="font-weight: 600; color: #1a237e; text-decoration: und
 [**📄 Paper**](https://www.mdpi.com/1424-8220/21/3/959)
 </div>
 </div>
+
 
 
 <!--  -->
@@ -289,17 +308,7 @@ Xu Zheng, Yexin Liu,<span style="font-weight: 600; color: #1a237e; text-decorati
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="underview">under review</div><img src='images/12-vmeta-survey.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
 
-## Vetaverse: Technologies, applications, and visions toward the intersection of metaverse, vehicles, and transportation systems
-Pengyuan Zhou, Jinjing Zhu, Yiting Wang,<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu</span>, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
-
-**Key Words:** Vehicular-Metaverse, Intelligent Transportation Systems, Immersive infotainment
-
-[**📄 Paper**](https://arxiv.org/pdf/2210.15109)
-</div>
-</div>
 
 
 

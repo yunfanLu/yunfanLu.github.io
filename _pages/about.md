@@ -17,20 +17,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-👋 Hi, I’m **Yunfan Lu**, a final-year Ph.D. student at **HKUST (GZ)**, advised by [Prof. Hui Xiong (Fellow of AAAS, AAAI and IEEE)](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en).
-I previously served as a **visiting researcher** at the [Robotics and Perception Group (RPG)](https://rpg.ifi.uzh.ch/people.html), led by [Prof. Davide Scaramuzza](https://rpg.ifi.uzh.ch/people_scaramuzza.html), at the **University of Zurich**.
-I also collaborate closely with [Prof. Yusheng Wang](https://ywang-robot.com/) at the University of Tokyo, [Dr. Xiaogang Xu](https://xuxiaogang.com/) at CUHK and [Dr. Yanlin Qian](https://scholar.google.co.uk/citations?user=EMnEhLIAAAAJ&hl=en) at Tampere University.
+Yunfan Lu is a final-year Ph.D. student at HKUST (GZ) advised by [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ&hl=en) (Fellow of AAAS, AAAI and IEEE).
+He has also worked with the Robotics and Perception Group, hosted by [Prof. Davide Scaramuzza](https://rpg.ifi.uzh.ch/people_scaramuzza.html).
+He collaborates with [Prof. Yusheng Wang](https://ywang-robot.com/) (UTokyo), [Dr. Xiaogang Xu](https://xuxiaogang.com/) (CUHK), and [Dr. Yanlin Qian](https://scholar.google.co.uk/citations?user=EMnEhLIAAAAJ&hl=en) (DJI/Hasselblad).
+He received his master’s degree from UCAS supervised by Prof. Jun Xiao, and his bachelor’s degree from NUST.
+<span style="color: #993388; font-style: italic;">His long-term goal is to build imaging systems that approach the agility of biological vision.</span>
 
-My research centers on **event-based vision and computational imaging**, with a focus on challenges, *e.g.,* HDR, low-light enhancement, deblurring, frame interpolation, rolling shutter correction, and super-resolution.
-<span style="color: #993388; font-style: italic;">
-My long-term objective is to develop imaging systems for robots that emulate the agility of biological vision by designing an integrated approach that includes optical structures, sensor technology, and advanced imaging algorithms.</span>
-
-I earned my master's degree from the University of Chinese Academy of Sciences under the supervision of [Prof. Jun Xiao](https://people.ucas.ac.cn/~xiaojun), where I received the China National Scholarship (top 0.8%). I was also a visiting student at INRIA, Paris. During my bachelor's at NUST, I was awarded a [Silver Medal](http://acm.pku.edu.cn/icpc_pku2017/2017awardlist.html) in the ACM/ICPC Asia Regional Contest.
-In industry, I gained experience with [Dr. Menglong Zhu](https://scholar.google.com/citations?user=y3xgouMAAAAJ), [Dr. Ye Gao](https://openreview.net/profile?id=~Ye_Gao1) and [Dr. LiChao Huang](https://scholar.google.com/citations?user=F2e_jZMAAAAJ&hl=en), focusing on computational photography for mobile devices. My passion for imaging technology has driven my work across both academia and industry.
-
-
-Feel free to reach out for discussions and collaborations. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0toinf`.
-
+Feel free to reach out. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0toinf`.
 
 
 # 🔥 News

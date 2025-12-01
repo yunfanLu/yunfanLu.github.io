@@ -1,0 +1,51 @@
+project:
+  name: yunfanlu-academic-site
+  description: >
+    Personal academic website for Yunfan Lu.
+    Jekyll-based static site with custom layouts.
+    Goal: clean, modern, high-end academic design
+    with emphasis on research, publications, and projects.
+
+paths:
+  ignore:
+    # Build output
+    - "_site/**"
+    # Ruby/Bundler files
+    - "Gemfile"
+    - "Gemfile.lock"
+    - ".ruby-version"
+    # Cursor config itself
+    - ".cursor/**"
+    # System files
+    - ".git/**"
+
+  assist:
+    # These folders require ongoing AI help
+    - "_layouts/**"
+    - "_includes/**"
+    - "_pages/**"
+    - "_sass/**"
+    - "assets/**"
+    - "docs/**"
+    - "HESIM/**"
+    - "images/**"
+    - "_config.yml"
+    - "README.md"
+
+rules:
+  style_guidelines:
+    html_css:
+      - "Keep layout clean and minimal."
+      - "Prefer semantic HTML5 structure: <section>, <article>, <header>."
+      - "Use consistent spacing, typography, and whitespace."
+      - "Prefer modern academic color palette: black, white, #0A0A0A, #1C1C1C, #003366 (Oxford blue)."
+
+    jekyll:
+      - "Follow Jekyll template best practices: modular includes, DRY layouts."
+      - "Use variables from _config.yml for author info and links."
+      - "Ensure collections for publications, projects, and datasets are well-structured."
+
+  coding_principles:
+    - "Code should be simple and readable."
+    - "Avoid unnecessary complexity."
+    - "Keep design components modular using incl

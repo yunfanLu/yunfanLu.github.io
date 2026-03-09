@@ -27,6 +27,8 @@ Feel free to reach out. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0to
 
 
 # 🔥 News
+- *2026.03*: &nbsp;🎉🎉 One paper accepted at **IEEE TMM**!
+- *2026.02*: &nbsp;🎉🎉 One paper accepted at **CVPR 2026**, [EvDehaze](https://evdehaze.github.io/)!
 - *2025.11*: &nbsp;🎉🎉 Two papers accepted: one at **AAAI 2025** and one at **IEEE T-AI**.!
 - *2025.10*: &nbsp;🎉🎉 Two paper accepted at **IJCV**!
 - *2025.09*: &nbsp;🎉🎉 One paper accepted at **IEEE TPAMI**!
@@ -46,6 +48,32 @@ Feel free to reach out. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0to
 
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/2603-CVPR-EvDehaze.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## From Events to Clarity: The Event-Guided Diffusion Framework for Dehazing
+Ling Wang\*,  <span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu * </span>, Wenzong Ma, Huizai Yao, Pengteng Li, Hui Xiong† 
+(\*Equal contribution)
+
+**Key Words:** Diffusion Framework , Event Camera
+
+[**💻 Page**](https://evdehaze.github.io/), [**📄 Paper**](https://arxiv.org/pdf/2511.11944v1)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE-TMM</div><img src='images/2603-TMM-GS.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## DeblurSplat: Traditional SfM-free 3D Gaussian Splatting with EventCamera for Robust Deblurring
+Pengteng Li, Pinhao Song, Weiyu Guo, Huizai Yao, <span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu † </span>, F. Richard Yu, Hui Xiong † 
+*(† Corresponding author)*
+
+**Key Words:** 3D GS, Event Camera
+
+[**📄 Paper**](https://arxiv.org/abs/2509.18898)
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV</div><img src='images/8-hrinr.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">

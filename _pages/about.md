@@ -43,11 +43,13 @@ Feel free to reach out. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0to
 
 
 # 🌟 Public Service
-- I have served as a reviewer for **TPAMI, IJCV, TIP, TMM, CVPR, ICCV, ECCV, NIPS, ICLR, ICML, AAAI, IJCAI, ACM-MM, ICASSP**.
-  - Awarded the 2024 Reviewer Certificate by Prof. Kyoung Mu Lee, the Editor-in-Chief  of IEEE TPAMI, for peer review contributions.
+- I have served as a reviewer for **TPAMI, TOG, TRO, IJCV, TIP, TMM, CVPR, ICCV, ECCV, NIPS, ICLR, ICML, AAAI, IJCAI, ACM-MM, ICASSP**.
+  - Awarded the 2025, 2024 Reviewer Certificate by Prof. Kyoung Mu Lee, the Editor-in-Chief  of IEEE TPAMI, for peer review contributions.
 
 
 # 📝 Publications
+
+<div class="publication-grid">
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/2603-CVPR-EvDehaze.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -266,10 +268,13 @@ Pengyuan Zhou, Jinjing Zhu, Yiting Wang,<span style="font-weight: 600; color: #1
 </div>
 </div>
 
+</div>
 
 
 <!--  -->
 # 📑 Underviewed Papers
+
+<div class="publication-grid">
 
 
 <!-- Under View -->
@@ -328,6 +333,7 @@ Xu Zheng, Yexin Liu,<span style="font-weight: 600; color: #1a237e; text-decorati
 </div>
 </div>
 
+</div>
 
 
 
@@ -345,6 +351,6 @@ Xu Zheng, Yexin Liu,<span style="font-weight: 600; color: #1a237e; text-decorati
 - 2020.07 - 2021.04, DJI, Algorithm Engineer in Shenzhen, China, Machine Learning Department, led by Dr. Menglong Zhu.
 - 2019.05 - 2020.02, Tencent, Multimedia Laboratory, Research Intern in Beijing, China, led by Dr. Shan Liu.
 
-<div id="clustrmap-container" style="width: 400px; height: 400px; display: flex; justify-content: center; align-items: center; overflow: hidden; position: relative; margin: 0 auto;">
+<div id="clustrmap-container" style="width: min(360px, 92vw); height: min(360px, 92vw); display: flex; justify-content: center; align-items: center; overflow: visible; position: relative; margin: 1rem auto 0;">
   <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=VbX3oPL9Em_6AJ0mfq2WBPf4-08G4ZPapaz7QR7iwaM"></script>
 </div>

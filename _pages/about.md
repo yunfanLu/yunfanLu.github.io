@@ -27,6 +27,7 @@ Feel free to reach out. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0to
 
 
 # 🔥 News
+- *2026.04*: &nbsp;🎉🎉 Our workshop "[Event-Based Multimodal Vision](https://eventbasemultimodalvision.github.io/)" has been accepted by ECCV 2026. Stay tuned!
 - *2026.03*: &nbsp;🎉🎉 One paper accepted at **IEEE TMM**!
 - *2026.02*: &nbsp;🎉🎉 One paper accepted at **CVPR 2026**, [EvDehaze](https://evdehaze.github.io/)!
 - *2025.11*: &nbsp;🎉🎉 Two papers accepted: one at **AAAI 2025** and one at **IEEE T-AI**.!

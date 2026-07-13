@@ -57,7 +57,7 @@ Feel free to reach out. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0to
 <div class='paper-box-text' markdown="1">
 
 ## Hybrid Event–Frame Sensors: Modeling, Calibration, and Simulation
-<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu * </span>,
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu </span>,
 Nico Messikommer, Xiaogang Xu, Liming Chen, Yuhan Chen, Nikola Zubic, Davide Scaramuzza, Hui Xiong
 
 **Key Words:** Hybrid Sensor, Event Camera

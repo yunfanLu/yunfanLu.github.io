@@ -27,8 +27,9 @@ Feel free to reach out. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0to
 
 
 # 🔥 News
+- *2026.06*: &nbsp;🎉🎉 One paper accepted at **ECCV 2026**, HESIM!
 - *2026.04*: &nbsp;🎉🎉 Our workshop "[Event-Based Multimodal Vision](https://eventbasemultimodalvision.github.io/)" has been accepted by ECCV 2026. Stay tuned!
-- *2026.03*: &nbsp;🎉🎉 One paper accepted at **IEEE TMM**!
+- *2026.03*: &nbsp;🎉🎉 One paper accepted at **IEEE TMM**, DeblurSplat!
 - *2026.02*: &nbsp;🎉🎉 One paper accepted at **CVPR 2026**, [EvDehaze](https://evdehaze.github.io/)!
 - *2025.11*: &nbsp;🎉🎉 Two papers accepted: one at **AAAI 2025** and one at **IEEE T-AI**.!
 - *2025.10*: &nbsp;🎉🎉 Two paper accepted at **IJCV**!
@@ -51,6 +52,19 @@ Feel free to reach out. Email: `ylu066@connect.hkust-gz.edu.cn`, WeChat: `for0to
 # 📝 Publications
 
 <div class="publication-grid">
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/hesim/2-APS-Noise-Calibration-Pixel-Circuit.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Hybrid Event–Frame Sensors: Modeling, Calibration, and Simulation
+<span style="font-weight: 600; color: #1a237e; text-decoration: underline dotted; text-underline-offset: 4px; background: linear-gradient(to top, #e3f2fd 30%, transparent 30%); padding: 2px 4px; border-radius: 4px;">Yunfan Lu * </span>,
+Nico Messikommer, Xiaogang Xu, Liming Chen, Yuhan Chen, Nikola Zubic, Davide Scaramuzza, Hui Xiong
+
+**Key Words:** Hybrid Sensor, Event Camera
+
+[**💻 Page**](https://yunfanlu.github.io/HESIM/), [**📄 Paper**](https://arxiv.org/pdf/2511.18037)
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/2603-CVPR-EvDehaze.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">

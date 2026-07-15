@@ -366,6 +366,6 @@ Xu Zheng, Yexin Liu,<span style="font-weight: 600; color: #1a237e; text-decorati
 - 2020.07 - 2021.04, DJI, Algorithm Engineer in Shenzhen, China, Machine Learning Department, led by Dr. Menglong Zhu.
 - 2019.05 - 2020.02, Tencent, Multimedia Laboratory, Research Intern in Beijing, China, led by Dr. Shan Liu.
 
-<div id="clustrmap-container" style="width: min(360px, 92vw); height: min(360px, 92vw); display: flex; justify-content: center; align-items: center; overflow: visible; position: relative; margin: 1rem auto 0;">
+<!-- <div id="clustrmap-container" style="width: min(360px, 92vw); height: min(360px, 92vw); display: flex; justify-content: center; align-items: center; overflow: visible; position: relative; margin: 1rem auto 0;">
   <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=VbX3oPL9Em_6AJ0mfq2WBPf4-08G4ZPapaz7QR7iwaM"></script>
-</div>
+</div> -->

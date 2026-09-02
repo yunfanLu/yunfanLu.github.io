@@ -70,9 +70,14 @@
       margin-bottom: 18px;
     }
 
+    /* Header layout for badge + title */
+    .header-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .title-left { min-width: 0; }
+    .eccv-badge { height: 44px; max-height: 56px; display: inline-block; }
+
     .authors { font-size: 0.9rem; margin-bottom: 4px; }
     .affiliations { font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }
-    .venue { font-size: 0.85rem; font-weight: 500; margin-bottom: 6px; }
+    .venue { font-size: 0.9rem; font-weight: 600; color: var(--accent); margin-bottom: 8px; }
 
     .links-row {
       display: flex;
@@ -126,6 +131,8 @@
 
     @media (max-width: 900px) {
       .two-col { grid-template-columns: minmax(0, 1fr); }
+      .header-top { flex-direction: column; align-items: flex-start; }
+      .eccv-badge { height: 36px; }
     }
 
     figure {
@@ -197,8 +204,14 @@
 
   <!-- HEADER -->
   <header class="header-block">
-    <div class="tagline">Hybrid Event–Frame Imaging • Noise Modeling • Simulation</div>
-    <h1>Hybrid Event–Frame Sensors: Modeling, Calibration, and Simulation</h1>
+    <div class="header-top">
+      <div class="title-left">
+        <div class="tagline">Hybrid Event–Frame Imaging • Noise Modeling • Simulation</div>
+        <h1>Hybrid Event–Frame Sensors: Modeling, Calibration, and Simulation</h1>
+      </div>
+
+      <img class="eccv-badge" src="https://eccv.ecva.net/static/core/img/eccv-navbar-logo.svg" alt="ECCV 2026" title="Accepted to ECCV 2026">
+    </div>
 
     <p class="authors">
       Yunfan LU<sup>1,2</sup>,
@@ -392,12 +405,12 @@
     <h2>Citation</h2>
     <p>If you find this work useful, please cite:</p>
     <pre><code>@inproceedings{lu2026hybrid,
-  title   = {Hybrid Event--Frame Sensors: Modeling, Calibration, and Simulation},
-  author  = {Yunfan Lu and Nico Messikommer and Xiaogang Xu and Liming Chen
-             and Yuhan Chen and Nikola Zubic and Davide Scaramuzza and Hui Xiong},
+  title     = {Hybrid Event--Frame Sensors: Modeling, Calibration, and Simulation},
+  author    = {Yunfan Lu and Nico Messikommer and Xiaogang Xu and Liming Chen
+               and Yuhan Chen and Nikola Zubic and Davide Scaramuzza and Hui Xiong},
   booktitle = {Proceedings of the European Conference on Computer Vision (ECCV)},
-  year    = {2026},
-  note    = {Accepted to ECCV 2026. Preprint available at arXiv:2511.18037}
+  year      = {2026},
+  note      = {Accepted to ECCV 2026. Preprint available at arXiv:2511.18037}
 }</code></pre>
   </section>
 

@@ -1,0 +1,66 @@
+{% if page.author and site.data.authors[page.author] %}
+  {% assign author = site.data.authors[page.author] %}
+{% else %}
+  {% assign author = site.author %}
+{% endif %}
+
+<div itemscope itemtype="http://schema.org/Person" class="profile_box lab-sidebar-card">
+  <div class="author__avatar">
+    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name" itemprop="name">{{ author.name }}</h3>
+    {% if author.employer %}
+      <p class="author__bio">{{ author.employer }}</p>
+    {% endif %}
+    {% if author.location %}
+      <p class="author__meta"><i class="fa fa-map-marker" aria-hidden="true"></i> {{ author.location }}</p>
+    {% endif %}
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Contact</button>
+
+    <ul class="author__urls social-icons">
+      {% if site.description %}
+        <li class="author__tagline">{{ site.description }}</li>
+      {% endif %}
+      {% if author.email %}
+        <li><a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a></li>
+      {% endif %}
+      {% if author.googlescholar %}
+        <li><a href="{{ author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
+      {% endif %}
+      {% if author.github %}
+        <li><a href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+      {% endif %}
+      {% if author.linkedin %}
+        <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+      {% endif %}
+      {% if author.orcid %}
+        <li><a href="{{ author.orcid }}"><i class="ai ai-orcid-square ai-fw" aria-hidden="true"></i> ORCID</a></li>
+      {% endif %}
+      <li><a href="{{ '/_pages/YunfanLu_CV.pdf' | relative_url }}"><i class="fas fa-file-alt" aria-hidden="true"></i> CV</a></li>
+      <li><a href="{{ '/_pages/YunfanLu_ResearchStatement.pdf' | relative_url }}"><i class="fas fa-scroll" aria-hidden="true"></i> Research Statement</a></li>
+    </ul>
+
+    <div class="author__urls_sm">
+      {% if author.email %}
+        <a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+      {% endif %}
+      {% if author.googlescholar %}
+        <a href="{{ author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
+      {% endif %}
+      {% if author.github %}
+        <a href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i></a>
+      {% endif %}
+      {% if author.linkedin %}
+        <a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+      {% endif %}
+      {% if author.orcid %}
+        <a href="{{ author.orcid }}"><i class="ai ai-orcid-square ai-fw" aria-hidden="true"></i></a>
+      {% endif %}
+    </div>
+  </div>
+</div>

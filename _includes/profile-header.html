@@ -1,0 +1,31 @@
+{% if page.author and site.data.authors[page.author] %}
+  {% assign author = site.data.authors[page.author] %}
+{% else %}
+  {% assign author = site.author %}
+{% endif %}
+
+<header class="lab-profile-header" itemscope itemtype="http://schema.org/Person">
+  <div class="lab-profile-header__main">
+    {% if author.employer %}
+      <p class="lab-profile-header__eyebrow">{{ author.employer }}</p>
+    {% endif %}
+    <h1 class="lab-profile-header__name" itemprop="name">{{ author.name }}</h1>
+    {% if site.description %}
+      <p class="lab-profile-header__summary">{{ site.description }}</p>
+    {% endif %}
+  </div>
+
+  <div class="lab-profile-header__actions">
+    {% if author.email %}
+      <a class="lab-chip" href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+    {% endif %}
+    {% if author.googlescholar %}
+      <a class="lab-chip" href="{{ author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Scholar</a>
+    {% endif %}
+    {% if author.github %}
+      <a class="lab-chip" href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+    {% endif %}
+    <a class="lab-chip" href="{{ '/_pages/YunfanLu_CV.pdf' | relative_url }}"><i class="fas fa-file-alt" aria-hidden="true"></i> CV</a>
+    <a class="lab-chip" href="#-publications"><i class="fas fa-book-open" aria-hidden="true"></i> Publications</a>
+  </div>
+</header>

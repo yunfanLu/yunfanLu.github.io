@@ -28,7 +28,8 @@ Email: `luyunfan"at"ust.hk`, WeChat: `for0toinf`.
 
 
 # News
-- *2026.11*: Invited to give a special talk at the Chinese Institute of Electronics (CIE) Young Scientists Forum.
+- *2026.12*: &nbsp;One paper accepted at **ICLR 2027**, MambaSEE!
+- *2026.11*:  Invited to give a special talk at the Chinese Institute of Electronics (CIE) Young Scientists Forum.
 - *2026.07*: &nbsp;Two paper accepted at **IEEE-TMM**!
 - *2026.06*: &nbsp;One paper accepted at **ECCV 2026**, HESIM!
 - *2026.04*: &nbsp;Our workshop "[Event-Based Multimodal Vision](https://eventbasemultimodalvision.github.io/)" has been accepted by ECCV 2026. Stay tuned!

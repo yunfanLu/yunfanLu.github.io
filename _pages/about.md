@@ -53,15 +53,29 @@ Email: `luyunfan"at"ust.hk`, WeChat: `for0toinf`.
   - Awarded the 2025, 2024 Reviewer Certificate by Prof. Kyoung Mu Lee, the Editor-in-Chief  of IEEE TPAMI, for peer review contributions.
 
 
-# Publications
+# Selected Publications <span class="publication-heading__note">(full list on <a href="https://scholar.google.com/citations?user=nPUR_0sAAAAJ">Google Scholar</a>)</span>
 
 <div class="publication-grid">
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/2027-iclr-mambasee.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## MambaSEE: Event-Guided Broad-Range Brightness Restoration
+Mingchao Xu, <span class="author-name">Yunfan Lu † </span>,
+
+**Key Words:** Mixed-Precision Quantization, Event Camera
+
+[**Page**](https://github.com/MingChaoXu/MambaSEE), [**Paper**](https://arxiv.org/pdf/2511.18037)
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE T-MM 2026</div><img src='images/2501-eventvl.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 ## EventVL: Understand Event Streams via Multimodal Large Language Model
-Pengteng Li, Wuyang Li, Pinhao Song, Huizai Yao, <span class="author-name">Yunfan Lu∗</span>, and Hui Xiong∗
+Pengteng Li, Wuyang Li, Pinhao Song, Huizai Yao, <span class="author-name">Yunfan Lu †</span>, and Hui Xiong∗
 
 
 **Key Words:** Vision Large Language Model, Event Camera
@@ -181,7 +195,7 @@ Kanghao Chen\*, Guoqiang Liang\*, <span class="author-name">Yunfan Lu*</span>, H
 <div class='paper-box-text' markdown="1">
 
 ## Self-supervised Learning of Event-guided Video Frame Interpolation for Rolling Shutter Frames
-<span class="author-name">Yunfan Lu*</span>, Guoqiang Liang\*, Lin Wang
+<span class="author-name">Yunfan Lu *</span>, Guoqiang Liang *, Lin Wang
 
 **Key Words:** Rolling Shutter Correction, Event-guided Video Frame Interpolation
 
@@ -288,17 +302,6 @@ Yusheng Wang,<span class="author-name">Yunfan Lu</span>, Ye Gao, Lin Wang, Zhiha
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE T-AI</div><img src='images/12-vmeta-survey.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-## Vetaverse: Technologies, applications, and visions toward the intersection of metaverse, vehicles, and transportation systems
-Pengyuan Zhou, Jinjing Zhu, Yiting Wang,<span class="author-name">Yunfan Lu</span>, Zixiang Wei, Haolin Shi, Yuchen Ding, Yu Gao, Qinglong Huang, Yan Shi, Ahmad Alhilal, Lik-Hang Lee, Tristan Braud, Pan Hui
-
-**Key Words:** Vehicular-Metaverse, Intelligent Transportation Systems, Immersive infotainment
-
-[**Paper**](https://arxiv.org/pdf/2210.15109)
-</div>
-</div>
 
 
 </div>

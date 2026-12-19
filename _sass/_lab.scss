@@ -200,6 +200,8 @@ a {
     letter-spacing: 0;
     line-height: 1.14;
     border-bottom: 1px solid var(--lab-border);
+
+    .publication-heading__note { font-size: 0.55em; }
   }
   h2 {
     margin: 0.8rem 0 0.3rem;

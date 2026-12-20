@@ -66,7 +66,7 @@ Mingchao Xu, <span class="author-name">Yunfan Lu † </span>,
 
 **Key Words:** Mixed-Precision Quantization, Event Camera
 
-[**Page**](https://github.com/MingChaoXu/MambaSEE), [**Paper**](https://arxiv.org/pdf/2511.18037)
+[**Page**](https://github.com/MingChaoXu/MambaSEE), [**Code**](https://mingchaoxu.github.io/MambaSEE/)
 </div>
 </div>
 
